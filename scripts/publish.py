@@ -22,6 +22,7 @@ import requests
 
 LINKEDIN_VERSION = os.getenv("LINKEDIN_VERSION", "202511")
 VK_API_VERSION = "5.199"
+META_GRAPH_VERSION = os.getenv("META_GRAPH_VERSION", "v27.0")
 
 
 def publish_meta(text: str, link: str, dry: bool) -> dict:
@@ -30,8 +31,9 @@ def publish_meta(text: str, link: str, dry: bool) -> dict:
         return {"ok": False, "error": "缺少 META_PAGE_ID / META_PAGE_TOKEN"}
     payload = {"message": text, "link": link}
     if dry:
-        return {"ok": True, "dry_run": True, "endpoint": f"graph.facebook.com/v27.0/{page_id}/feed", "payload": payload}
-    r = requests.post(f"https://graph.facebook.com/v27.0/{page_id}/feed",
+        return {"ok": True, "dry_run": True,
+                "endpoint": f"graph.facebook.com/{META_GRAPH_VERSION}/{page_id}/feed", "payload": payload}
+    r = requests.post(f"https://graph.facebook.com/{META_GRAPH_VERSION}/{page_id}/feed",
                       data=payload, params={"access_token": token}, timeout=30)
     return {"ok": r.ok, "response": r.json()}
 
@@ -42,10 +44,34 @@ def publish_instagram(image_url: str, caption: str, dry: bool) -> dict:
         return {"ok": False, "error": "缺少 META_IG_USER_ID / META_PAGE_TOKEN"}
     payload = {"image_url": image_url, "caption": caption}
     if dry:
-        return {"ok": True, "dry_run": True, "endpoint": f"graph.facebook.com/v27.0/{ig_id}/media", "payload": payload}
-    r = requests.post(f"https://graph.facebook.com/v27.0/{ig_id}/media",
+        return {"ok": True, "dry_run": True,
+                "endpoint": f"graph.facebook.com/{META_GRAPH_VERSION}/{ig_id}/media", "payload": payload}
+    r = requests.post(f"https://graph.facebook.com/{META_GRAPH_VERSION}/{ig_id}/media",
                       data={**payload, "access_token": token}, timeout=30)
-    return {"ok": r.ok, "response": r.json()}
+    if not r.ok:
+        return {"ok": False, "response": r.json()}
+    media_id = r.json().get("id")
+    pub = requests.post(f"https://graph.facebook.com/{META_GRAPH_VERSION}/{ig_id}/media_publish",
+                        data={"creation_id": media_id, "access_token": token}, timeout=30)
+    return {"ok": pub.ok, "response": pub.json()}
+
+
+def publish_instagram_reel(video_url: str, caption: str, dry: bool) -> dict:
+    ig_id, token = os.getenv("META_IG_USER_ID"), os.getenv("META_PAGE_TOKEN")
+    if not (ig_id and token):
+        return {"ok": False, "error": "缺少 META_IG_USER_ID / META_PAGE_TOKEN"}
+    payload = {"media_type": "REELS", "video_url": video_url, "caption": caption}
+    if dry:
+        return {"ok": True, "dry_run": True,
+                "endpoint": f"graph.facebook.com/{META_GRAPH_VERSION}/{ig_id}/media", "payload": payload}
+    r = requests.post(f"https://graph.facebook.com/{META_GRAPH_VERSION}/{ig_id}/media",
+                      data={**payload, "access_token": token}, timeout=60)
+    if not r.ok:
+        return {"ok": False, "response": r.json()}
+    media_id = r.json().get("id")
+    pub = requests.post(f"https://graph.facebook.com/{META_GRAPH_VERSION}/{ig_id}/media_publish",
+                        data={"creation_id": media_id, "access_token": token}, timeout=60)
+    return {"ok": pub.ok, "response": pub.json()}
 
 
 def publish_youtube(video_file: str, title: str, description: str, dry: bool) -> dict:
@@ -76,20 +102,20 @@ def publish_linkedin(text: str, link: str, dry: bool) -> dict:
     token, urn = os.getenv("LINKEDIN_ACCESS_TOKEN"), os.getenv("LINKEDIN_AUTHOR_URN")
     if not (token and urn):
         return {"ok": False, "error": "缺少 LINKEDIN_ACCESS_TOKEN / LINKEDIN_AUTHOR_URN"}
+    # Posts API (replaces deprecated ugcPosts): article link goes into commentary.
+    commentary = f"{text}\n{link}" if link else text
     payload = {
-        "author": urn, "lifecycleState": "PUBLISHED",
-        "specificContent": {"com.linkedin.ugc.ShareContent": {
-            "shareCommentary": {"text": text},
-            "shareMediaCategory": "ARTICLE" if link else "NONE",
-            "media": [{"status": "READY", "originalUrl": link}] if link else []}},
-        "visibility": {"com.linkedin.ugc.MemberNetworkVisibility": "PUBLIC"},
+        "author": urn,
+        "commentary": commentary,
+        "visibility": "PUBLIC",
+        "distribution": {"feedDistribution": "MAIN_FEED", "targetEntities": [], "thirdPartyDistributionChannels": []},
+        "lifecycleState": "PUBLISHED",
     }
     if dry:
         return {"ok": True, "dry_run": True, "endpoint": "api.linkedin.com/rest/posts", "payload": payload}
     r = requests.post("https://api.linkedin.com/rest/posts", json=payload,
                       headers={"Authorization": f"Bearer {token}",
                                "Content-Type": "application/json",
-                               "X-Restli-Protocol-Version": "2.0.0",
                                "LinkedIn-Version": LINKEDIN_VERSION}, timeout=30)
     return {"ok": r.ok, "response": r.text[:500]}
 
@@ -102,8 +128,9 @@ def publish_whatsapp(phone: str, template: str, dry: bool) -> dict:
     payload = {"messaging_product": "whatsapp", "to": phone, "type": "template",
                "template": {"name": tpl, "language": {"code": "en"}}}
     if dry:
-        return {"ok": True, "dry_run": True, "endpoint": f"graph.facebook.com/v21.0/{phone_id}/messages", "payload": payload}
-    r = requests.post(f"https://graph.facebook.com/v21.0/{phone_id}/messages", json=payload,
+        return {"ok": True, "dry_run": True,
+                "endpoint": f"graph.facebook.com/{META_GRAPH_VERSION}/{phone_id}/messages", "payload": payload}
+    r = requests.post(f"https://graph.facebook.com/{META_GRAPH_VERSION}/{phone_id}/messages", json=payload,
                       headers={"Authorization": f"Bearer {token}"}, timeout=30)
     return {"ok": r.ok, "response": r.json()}
 
@@ -134,10 +161,27 @@ def publish_vk(text: str, link: str, dry: bool) -> dict:
 
 
 ADAPTERS = {
-    "meta": publish_meta, "instagram": publish_instagram, "youtube": publish_youtube,
-    "linkedin": publish_linkedin, "whatsapp": publish_whatsapp,
-    "zalo": publish_zalo, "vk": publish_vk,
+    "meta": publish_meta, "instagram": publish_instagram, "instagram_reel": publish_instagram_reel,
+    "youtube": publish_youtube, "linkedin": publish_linkedin,
+    "whatsapp": publish_whatsapp, "zalo": publish_zalo, "vk": publish_vk,
 }
+
+
+def dispatch(platform: str, text: str, link: str = "", image_url: str = "",
+             video: str = "", title: str = "", phone: str = "", template: str = "",
+             dry: bool = True) -> dict:
+    """Unified entry point used by both CLI and the staggered distributor."""
+    if platform == "youtube":
+        return publish_youtube(video, title or text, text + ("\n" + link if link else ""), dry)
+    if platform == "instagram":
+        return publish_instagram(image_url, text, dry)
+    if platform == "instagram_reel":
+        return publish_instagram_reel(video, text, dry)
+    if platform == "whatsapp":
+        return publish_whatsapp(phone, template, dry)
+    if platform in ("meta", "linkedin", "vk"):
+        return ADAPTERS[platform](text, link, dry)
+    return ADAPTERS[platform](text, dry)
 
 
 def main() -> None:
@@ -147,22 +191,14 @@ def main() -> None:
     ap.add_argument("--link", default="")
     ap.add_argument("--image-url", default="")
     ap.add_argument("--video", default="")
+    ap.add_argument("--title", default="")
     ap.add_argument("--phone", default="")
     ap.add_argument("--template", default="")
     ap.add_argument("--execute", action="store_true", help="真正发布；不加此参数仅 dry-run")
     args = ap.parse_args()
     dry = not args.execute
-
-    if args.platform == "youtube":
-        result = publish_youtube(args.video, args.text, args.link or args.text, dry)
-    elif args.platform == "instagram":
-        result = publish_instagram(args.image_url, args.text, dry)
-    elif args.platform == "whatsapp":
-        result = publish_whatsapp(args.phone, args.template, dry)
-    elif args.platform in ("meta", "linkedin", "vk"):
-        result = ADAPTERS[args.platform](args.text, args.link, dry)
-    else:
-        result = ADAPTERS[args.platform](args.text, dry)
+    result = dispatch(args.platform, args.text, args.link, args.image_url, args.video,
+                      args.title, args.phone, args.template, dry)
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
     root = Path(__file__).resolve().parent.parent

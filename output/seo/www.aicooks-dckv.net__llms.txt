@@ -1,0 +1,36 @@
+# www.aicooks-dckv.net
+
+AICOOKS DCKV — система интеллектуальной вентиляции коммерческих кухонь: замеренная экономия 50–80%, срок окупаемости 12–24 месяца.
+
+## Official pages
+- https://www.aicooks-dckv.net/about/
+- https://www.aicooks-dckv.net/products/
+- https://www.aicooks-dckv.net/solutions/
+- https://www.aicooks-dckv.net/faq/
+- https://www.aicooks-dckv.net/dckv/faq/
+- https://www.aicooks-dckv.net/zoning/faq/
+- https://www.aicooks-dckv.net/truly/faq/
+- https://www.aicooks-dckv.net/truly/premium/faq/
+- https://www.aicooks-dckv.net/products/control-cabinet/
+- https://www.aicooks-dckv.net/products/smart-controller/
+- https://www.aicooks-dckv.net/products/damper/
+- https://www.aicooks-dckv.net/products/smoke-sensor/
+- https://www.aicooks-dckv.net/products/heat-sensor/
+- https://www.aicooks-dckv.net/products/uv-module/
+- https://www.aicooks-dckv.net/products/purifier-interface/
+- https://www.aicooks-dckv.net/products/fire-interface/
+- https://www.aicooks-dckv.net/products/bms-gateway/
+- https://www.aicooks-dckv.net/products/display-panel/
+- https://www.aicooks-dckv.net/solutions/contractors/01/
+- https://www.aicooks-dckv.net/solutions/contractors/02/
+
+## Key Q&A
+Q: Какую экономию электроэнергии обеспечивает AICOOKS DCKV?
+A: Замеренная экономия электроэнергии вытяжных вентиляторов составляет 50–80%; лабораторный результат CVC — 54,13%.
+Q: Каков срок окупаемости системы DCKV?
+A: Типичный срок окупаемости — 12–24 месяца в зависимости от объекта и тарифов на электроэнергию.
+Q: Сохраняется ли качество вытяжки при экономии?
+A: Да. Датчики реального времени управляют вытяжкой, притоком, клапанами и UV, с интеграцией BMS/BACnet и резервированием VFD.
+
+## Contact
+- Sales: jimmy@hedy.com.cn

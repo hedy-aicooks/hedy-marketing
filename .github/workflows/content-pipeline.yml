@@ -1,8 +1,8 @@
 name: Daily product video pipeline (cloud CPU, zero model credits)
 
+# Scheduled rendering is now handled by hedy-studio/.github/workflows/cloud-video-batch.yml
+# (Remotion 5-scene multi-language template). Kept manual-only for legacy comparison.
 on:
-  schedule:
-    - cron: '40 3 * * *'
   workflow_dispatch:
     inputs:
       approve_publish:

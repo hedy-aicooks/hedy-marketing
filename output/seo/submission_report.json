@@ -1,16 +1,49 @@
 {
-  "generated_at": "2026-12-30T09:53:23.345877+00:00",
-  "submit": false,
+  "generated_at": "2026-12-30T11:19:56.092547+00:00",
+  "submit": true,
   "domains": {
+    "www.hedydrives.com": {
+      "sitemap_urls": 2033,
+      "faq_items": 3
+    },
+    "www.aicooks-dckv.com": {
+      "sitemap_urls": 1456,
+      "faq_items": 3
+    },
     "www.aicooks-dckv.net": {
       "sitemap_urls": 820,
+      "faq_items": 3
+    },
+    "www.hedycomputer.com": {
+      "sitemap_urls": 2800,
       "faq_items": 3
     }
   },
   "submissions": [
     {
+      "domain": "www.hedydrives.com",
+      "sitemap": "https://www.hedydrives.com/sitemap.xml",
+      "google": "dry-run",
+      "bing": "dry-run",
+      "yandex": "dry-run"
+    },
+    {
+      "domain": "www.aicooks-dckv.com",
+      "sitemap": "https://www.aicooks-dckv.com/sitemap.xml",
+      "google": "dry-run",
+      "bing": "dry-run",
+      "yandex": "dry-run"
+    },
+    {
       "domain": "www.aicooks-dckv.net",
       "sitemap": "https://www.aicooks-dckv.net/sitemap.xml",
+      "google": "dry-run",
+      "bing": "dry-run",
+      "yandex": "dry-run"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "sitemap": "https://www.hedycomputer.com/sitemap.xml",
       "google": "dry-run",
       "bing": "dry-run",
       "yandex": "dry-run"

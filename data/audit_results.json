@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T03:23:12.941393+00:00",
+  "generated_at": "2026-12-30T11:19:45.085678+00:00",
   "sites": [
     {
       "domain": "www.hedydrives.com",
       "status": 200,
-      "elapsed_ms": 23723,
+      "elapsed_ms": 116,
       "title": "HEDY | OEM VFDs & Solar Pump Controllers for Industry | HEDY",
       "description": "HEDY builds HD700 and HD710 VFDs and HD300 solar pump controllers. Application-engineered industrial drives with private label, parameter presets and retrofit support.",
       "h1": [
@@ -20,15 +20,15 @@
       "sitemap_urls": 2033,
       "robots": 200,
       "llms_txt": 0,
-      "pages_sampled": 4,
+      "pages_sampled": 12,
       "health_score": 100
     },
     {
       "domain": "www.aicooks-dckv.com",
       "status": 200,
-      "elapsed_ms": 7159,
+      "elapsed_ms": 197,
       "title": "AICOOKS DCKV | Smart Kitchen Ventilation, Measurable Savings",
-      "description": "Demand-controlled kitchen ventilation that cuts exhaust fan electricity by 50â80%. AI sensors, VFD control and dampers retrofit to existing hoods. UL and CE certified.",
+      "description": "Demand-controlled kitchen ventilation that cuts exhaust fan electricity by 50–80%. AI sensors, VFD control and dampers retrofit to existing hoods. UL and CE certified.",
       "h1": [
         "All fans that auto adapt to kitchen working load ON DEMAND."
       ],
@@ -42,17 +42,17 @@
       "sitemap_urls": 1456,
       "robots": 200,
       "llms_txt": 0,
-      "pages_sampled": 8,
+      "pages_sampled": 12,
       "health_score": 100
     },
     {
       "domain": "www.aicooks-dckv.net",
       "status": 200,
-      "elapsed_ms": 2628,
-      "title": "ÐÐ½ÑÐµÐ»Ð»ÐµÐºÑÑÐ°Ð»ÑÐ½Ð°Ñ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ñ ÐºÑÑÐ½Ð¸: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ 50â80 % | DCKV",
-      "description": "Ð Ð°ÑÑÑÐ¸ÑÐ°Ð¹ÑÐµ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ Ð²ÑÑÑÐ¶ÐºÐ¸ Ð±ÐµÑÐ¿Ð»Ð°ÑÐ½Ð¾: DCKV Ð¼ÐµÐ½ÑÐµÑ ÑÐºÐ¾ÑÐ¾ÑÑÑ Ð¿Ð¾ Ð³Ð¾ÑÐ¾Ð²ÐºÐµ ÐºÑÑÐ½Ð¸, Ð´Ð°ÑÑÐ¸ÐºÐ¸ ÑÐµÐ¿Ð»Ð° Ð¸ Ð´ÑÐ¼Ð°, ÑÐ°ÑÑÐ¾ÑÐ½ÑÐµ Ð¿ÑÐ¸Ð²Ð¾Ð´Ñ, Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑ.",
+      "elapsed_ms": 134,
+      "title": "Интеллектуальная вентиляция кухни: экономия 50–80 % | DCKV",
+      "description": "Рассчитайте экономию вытяжки бесплатно: DCKV меняет скорость по готовке кухни, датчики тепла и дыма, частотные приводы, окупаемость 12–24 мес.",
       "h1": [
-        "ÐÐ½ÑÐµÐ»Ð»ÐµÐºÑÑÐ°Ð»ÑÐ½Ð°Ñ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ñ ÐºÑÑÐ½Ð¸: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¸ÑÐµÑÑÐ²Ð° 50â80 %"
+        "Интеллектуальная вентиляция кухни: экономия электричества 50–80 %"
       ],
       "canonical": "https://www.aicooks-dckv.net/",
       "og_image": "https://www.aicooks-dckv.net/assets/img/seo/shkafy-upravleniya-dckv-kuhnya.png",
@@ -61,16 +61,16 @@
       "img_missing_alt": 0,
       "internal_links": 60,
       "sitemap": 200,
-      "sitemap_urls": 9,
+      "sitemap_urls": 820,
       "robots": 200,
       "llms_txt": 200,
-      "pages_sampled": 7,
+      "pages_sampled": 12,
       "health_score": 100
     },
     {
       "domain": "www.hedycomputer.com",
       "status": 200,
-      "elapsed_ms": 2411,
+      "elapsed_ms": 126,
       "title": "HEDY | OEM ODM Computing, Display, Power & EMS Manufacturer",
       "description": "HEDY manufactures PCs, industrial panel PCs, touch kiosks, PoE switches and PCBA in Guangzhou. OEM/ODM and EMS with in-house SMT and DIP lines.",
       "h1": [
@@ -88,45 +88,117 @@
       "sitemap_urls": 2800,
       "robots": 200,
       "llms_txt": 200,
-      "pages_sampled": 8,
+      "pages_sampled": 12,
       "health_score": 100
     }
   ],
   "catalog": [
     {
       "domain": "www.hedydrives.com",
-      "url": "https://www.hedydrives.com/about.html",
-      "title": "About HEDY â Guangzhou HEDY Intelligent Equipment Co., Ltd. | HEDY",
-      "h1": "A focused drive company with a clear position.",
-      "description": "Learn about Guangzhou HEDY Intelligent Equipment: three current product families, in-house manufacturing and testing, and application-focused OEM engineering for industrial machine builders.",
-      "excerpt": "Guangzhou HEDY Intelligent Equipment Co., Ltd. designs and manufactures variable frequency drives and photovoltaic pump controllers for industrial and off-grid water applications.",
+      "url": "https://www.hedydrives.com/products.html",
+      "title": "Products — HD700, HD710 & HD300 | HEDY",
+      "h1": "Products with a purpose.",
+      "description": "Compare the three HEDY product families: HD700 vector drive, HD710 economy drive and HD300 solar pump controller. Specifications, applications and OEM options.",
+      "excerpt": "Every HEDY product is supported by documentation, application engineering and a defined OEM path. No discontinued lines, no catalogue filler.",
       "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
     },
     {
       "domain": "www.hedydrives.com",
-      "url": "https://www.hedydrives.com/cases.html",
-      "title": "Case Studies â HEDY Drives in OEM Machines | HEDY",
-      "h1": "Cases built from machine problems.",
-      "description": "HEDY application cases across cold storage, solar pumping, water supply, textile, stone cutting, injection moulding, extrusion, aquaculture and other industrial machines.",
-      "excerpt": "Each case describes an application challenge, the HEDY configuration and the result. No generic testimonials.",
+      "url": "https://www.hedydrives.com/products-comparison.html",
+      "title": "HD700 vs HD710 vs HD300 — Product Comparison | HEDY",
+      "h1": "Three products, compared clearly.",
+      "description": "Side-by-side comparison of HEDY HD700, HD710 and HD300: voltage, power, control method, torque, communication and ideal applications.",
+      "excerpt": "Use the technical comparison below, then open the sizing page for the product you are considering.",
       "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
     },
     {
       "domain": "www.hedydrives.com",
-      "url": "https://www.hedydrives.com/oem-imoticon.html",
-      "title": "Imoticon Drives â Our UK Brand â HEDY | HEDY",
-      "h1": "Imoticon Drives â Our UK Brand",
-      "description": "A proven OEM partnership: Imoticon Drives co-develops the drive hardware and firmware with HEDY and sells the ID700 series at scale in the British and European market. HEDY deliberately stays out of that market to protect the partner. HEDY supports machine builders and distributors with three stable drive platforms.",
-      "excerpt": "A proven OEM partnership: Imoticon Drives co-develops the drive hardware and firmware with HEDY and sells the ID700 series at scale in the British and European market. HEDY deliberately stays out of that market to protect the partner.",
+      "url": "https://www.hedydrives.com/products-hd700.html",
+      "title": "HD700 Vector General-Purpose Drive — Specifications, Features & OEM Options | HEDY",
+      "h1": "HD700 Vector General-Purpose Drive",
+      "description": "A dual-CPU, high-performance open-loop vector platform with 0.5 Hz / 100% starting torque, 16-step speed, a built-in programmable platform and Modbus RTU. The core OEM platform for compressors, pumps and process machines from 0.4 to 400 kW. Explore specifications, applications, manuals and OEM options for HD700.",
+      "excerpt": "A dual-CPU, high-performance open-loop vector platform with 0.5 Hz / 100% starting torque, 16-step speed, a built-in programmable platform and Modbus RTU. The core OEM platform for compressors, pumps and process machines from 0.4 to 400 kW.",
       "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
     },
     {
       "domain": "www.hedydrives.com",
-      "url": "https://www.hedydrives.com/oem-packaging.html",
-      "title": "OEM Packaging & Documentation â HEDY | HEDY",
-      "h1": "OEM Packaging & Documentation",
-      "description": "Export-ready packing, multilingual manuals and documentation that matches the unit shipped. HEDY supports machine builders and distributors with three stable drive platforms.",
-      "excerpt": "Export-ready packing, multilingual manuals and documentation that matches the unit shipped.",
+      "url": "https://www.hedydrives.com/products-hd700-features.html",
+      "title": "HD700 Features — HD700 Vector General-Purpose Drive | HEDY",
+      "h1": "HD700 Features",
+      "description": "What the platform does, and why it matters on a real machine. A dual-CPU, high-performance open-loop vector platform with 0.5 Hz / 100% starting torque, 16-step speed, a built-in programmable platform and Modbus RTU. The core OEM platform for compressors, pumps and process machines from 0.4 to 400 kW.",
+      "excerpt": "What the platform does, and why it matters on a real machine.",
+      "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
+    },
+    {
+      "domain": "www.hedydrives.com",
+      "url": "https://www.hedydrives.com/products-hd700-specifications.html",
+      "title": "HD700 Specifications — HD700 Vector General-Purpose Drive | HEDY",
+      "h1": "HD700 Specifications",
+      "description": "Technical data taken from the HEDY product documentation. Confirm exact model details before ordering. A dual-CPU, high-performance open-loop vector platform with 0.5 Hz / 100% starting torque, 16-step speed, a built-in programmable platform and Modbus RTU. The core OEM platform for compressors, pumps and process machines from 0.4 to 400 kW.",
+      "excerpt": "Technical data taken from the HEDY product documentation. Confirm exact model details before ordering.",
+      "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
+    },
+    {
+      "domain": "www.hedydrives.com",
+      "url": "https://www.hedydrives.com/products-hd700-applications.html",
+      "title": "HD700 Applications — HD700 Vector General-Purpose Drive | HEDY",
+      "h1": "HD700 Applications",
+      "description": "Industries and machine types where this platform is a practical fit. A dual-CPU, high-performance open-loop vector platform with 0.5 Hz / 100% starting torque, 16-step speed, a built-in programmable platform and Modbus RTU. The core OEM platform for compressors, pumps and process machines from 0.4 to 400 kW.",
+      "excerpt": "Industries and machine types where this platform is a practical fit.",
+      "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
+    },
+    {
+      "domain": "www.hedydrives.com",
+      "url": "https://www.hedydrives.com/products-hd700-faq.html",
+      "title": "HD700 FAQ — HD700 Vector General-Purpose Drive | HEDY",
+      "h1": "HD700 FAQ",
+      "description": "Frequently asked questions about selection, customization, delivery and support. A dual-CPU, high-performance open-loop vector platform with 0.5 Hz / 100% starting torque, 16-step speed, a built-in programmable platform and Modbus RTU. The core OEM platform for compressors, pumps and process machines from 0.4 to 400 kW.",
+      "excerpt": "Frequently asked questions about selection, customization, delivery and support.",
+      "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
+    },
+    {
+      "domain": "www.hedydrives.com",
+      "url": "https://www.hedydrives.com/products-hd700-manuals.html",
+      "title": "HD700 Manuals & Downloads — HD700 Vector General-Purpose Drive | HEDY",
+      "h1": "HD700 Manuals & Downloads",
+      "description": "Documents available for this product and how to request model-specific files. A dual-CPU, high-performance open-loop vector platform with 0.5 Hz / 100% starting torque, 16-step speed, a built-in programmable platform and Modbus RTU. The core OEM platform for compressors, pumps and process machines from 0.4 to 400 kW.",
+      "excerpt": "Documents available for this product and how to request model-specific files.",
+      "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
+    },
+    {
+      "domain": "www.hedydrives.com",
+      "url": "https://www.hedydrives.com/products-hd700-oem.html",
+      "title": "HD700 OEM Options — HD700 Vector General-Purpose Drive | HEDY",
+      "h1": "HD700 OEM Options",
+      "description": "What can be customized on this platform for machine builders and distributors. A dual-CPU, high-performance open-loop vector platform with 0.5 Hz / 100% starting torque, 16-step speed, a built-in programmable platform and Modbus RTU. The core OEM platform for compressors, pumps and process machines from 0.4 to 400 kW.",
+      "excerpt": "What can be customized on this platform for machine builders and distributors.",
+      "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
+    },
+    {
+      "domain": "www.hedydrives.com",
+      "url": "https://www.hedydrives.com/products-hd700-sizing.html",
+      "title": "HD700 Sizing Guide — HD700 Vector General-Purpose Drive | HEDY",
+      "h1": "HD700 Sizing Guide",
+      "description": "A step-by-step method to select voltage, power and options for this product. A dual-CPU, high-performance open-loop vector platform with 0.5 Hz / 100% starting torque, 16-step speed, a built-in programmable platform and Modbus RTU. The core OEM platform for compressors, pumps and process machines from 0.4 to 400 kW.",
+      "excerpt": "A step-by-step method to select voltage, power and options for this product.",
+      "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
+    },
+    {
+      "domain": "www.hedydrives.com",
+      "url": "https://www.hedydrives.com/products-hd710.html",
+      "title": "HD710 Economy General-Purpose Drive — Specifications, Features & OEM Options | HEDY",
+      "h1": "HD710 Economy General-Purpose Drive",
+      "description": "A compact, easy-to-use open-loop vector drive on a new-generation IGBT platform. Built-in braking unit and EMC filter, concise parameters and low-DC-voltage operation make it a practical OEM and retrofit choice from 0.4 to 7.5 kW. Explore specifications, applications, manuals and OEM options for HD710.",
+      "excerpt": "A compact, easy-to-use open-loop vector drive on a new-generation IGBT platform. Built-in braking unit and EMC filter, concise parameters and low-DC-voltage operation make it a practical OEM and retrofit choice from 0.4 to 7.5 kW.",
+      "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
+    },
+    {
+      "domain": "www.hedydrives.com",
+      "url": "https://www.hedydrives.com/products-hd710-features.html",
+      "title": "HD710 Features — HD710 Economy General-Purpose Drive | HEDY",
+      "h1": "HD710 Features",
+      "description": "What the platform does, and why it matters on a real machine. A compact, easy-to-use open-loop vector drive on a new-generation IGBT platform. Built-in braking unit and EMC filter, concise parameters and low-DC-voltage operation make it a practical OEM and retrofit choice from 0.4 to 7.5 kW.",
+      "excerpt": "What the platform does, and why it matters on a real machine.",
       "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
     },
     {
@@ -202,67 +274,175 @@
       "image": "https://www.aicooks-dckv.com/assets/images/case-qsr.jpg"
     },
     {
+      "domain": "www.aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/case-studies/university-canteen.html",
+      "title": "University Canteen: Matching Ventilation to Meal Peaks | AICOOKS DCKV",
+      "h1": "University Canteen: Matching Ventilation to Meal Peaks",
+      "description": "A large campus canteen uses demand control to follow sharp lunch peaks and long quiet periods, cutting fan energy without compromising capture during the busiest service.",
+      "excerpt": "Sensor-led exhaust, supply, dampers, UV and BMS control for premium projects.",
+      "image": "https://www.aicooks-dckv.com/assets/images/case-university.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/case-studies/shopping-mall-food-court.html",
+      "title": "Mall Food Court: Shared Plant, Fair Cost Allocation | AICOOKS DCKV",
+      "h1": "Mall Food Court: Shared Plant, Fair Cost Allocation",
+      "description": "A food court with many vendors on one exhaust system uses per-hood metering and LoRa wireless zones to allocate cost fairly without major new cabling.",
+      "excerpt": "Sensor-led exhaust, supply, dampers, UV and BMS control for premium projects.",
+      "image": "https://www.aicooks-dckv.com/assets/images/case-mall.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/case-studies/hospital-kitchen.html",
+      "title": "Hospital Kitchen: Low Noise, Reliable Extraction, Clear Records | AICOOKS DCKV",
+      "h1": "Hospital Kitchen: Low Noise, Reliable Extraction, Clear Records",
+      "description": "A hospital staff restaurant combines quiet operation, fire interlock and detailed event logging to meet healthcare environment expectations while controlling ventilation energy.",
+      "excerpt": "Sensor-led exhaust, supply, dampers, UV and BMS control for premium projects.",
+      "image": "https://www.aicooks-dckv.com/assets/images/case-hospital.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/truly/parameter-display.html",
+      "title": "Real-Time Fan Parameters on the Truly Controller",
+      "h1": "The numbers are on the cabinet",
+      "description": "The Truly controller displays output frequency, output current, real-time power, energy-saving ratio and consumed power, giving facility teams visible, verifiable performance.",
+      "excerpt": "Sensor-led exhaust, supply, dampers, UV and BMS control for premium projects.",
+      "image": "https://www.aicooks-dckv.com/assets/images/dckv-smart-controller.jpg"
+    },
+    {
       "domain": "www.aicooks-dckv.net",
       "url": "https://www.aicooks-dckv.net/about/",
-      "title": "Ð ÐºÐ¾Ð¼Ð¿Ð°Ð½Ð¸Ð¸ AICOOKS DCKV | AICOOKS DCKV",
-      "h1": "Ð ÐºÐ¾Ð¼Ð¿Ð°Ð½Ð¸Ð¸ AICOOKS DCKV",
-      "description": "ÐÑÐ¾Ð¸Ð·Ð²Ð¾Ð´Ð¸ÑÐµÐ»Ñ ÑÐ¸ÑÑÐµÐ¼ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ¾Ð½Ñ AICOOKS DCKV: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¾ÑÐ½ÐµÑÐ³Ð¸Ð¸ Ð½Ð° Ð²ÑÑÑÐ¶ÐºÐµ 50â80 % Ð¸ Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑÑÑÐ°. ÐÐ°Ð¿ÑÐ¾ÑÐ¸ÑÐµ ÑÐ°ÑÑÑÑ.",
-      "excerpt": "ÐÑÐ¾Ð¸Ð·Ð²Ð¾Ð´Ð¸ÑÐµÐ»Ñ ÑÐ¸ÑÑÐµÐ¼ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ¾Ð½Ñ AICOOKS DCKV: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¾ÑÐ½ÐµÑÐ³Ð¸Ð¸ Ð½Ð° Ð²ÑÑÑÐ¶ÐºÐµ 50â80 % Ð¸ Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑÑÑÐ°. ÐÐ°Ð¿ÑÐ¾ÑÐ¸ÑÐµ ÑÐ°ÑÑÑÑ.",
+      "title": "О компании AICOOKS DCKV | AICOOKS DCKV",
+      "h1": "О компании AICOOKS DCKV",
+      "description": "Производитель систем вентиляции кухонь AICOOKS DCKV: экономия электроэнергии на вытяжке 50–80 % и окупаемость 12–24 месяца. Запросите расчёт.",
+      "excerpt": "Производитель систем вентиляции кухонь AICOOKS DCKV: экономия электроэнергии на вытяжке 50–80 % и окупаемость 12–24 месяца. Запросите расчёт.",
       "image": "https://www.aicooks-dckv.net/assets/img/crop/crop-dckv-control-system.jpg"
     },
     {
       "domain": "www.aicooks-dckv.net",
-      "url": "https://www.aicooks-dckv.net/case-studies/",
-      "title": "ÐÐ·Ð¼ÐµÑÐµÐ½Ð½ÑÐµ ÑÐµÐ·ÑÐ»ÑÑÐ°ÑÑ Ð½Ð° ÑÐµÐ°Ð»ÑÐ½ÑÑ Ð¾Ð±ÑÐµÐºÑÐ°Ñ | AICOOKS DCKV",
-      "h1": "ÐÐ·Ð¼ÐµÑÐµÐ½Ð½ÑÐµ ÑÐµÐ·ÑÐ»ÑÑÐ°ÑÑ Ð½Ð° ÑÐµÐ°Ð»ÑÐ½ÑÑ Ð¾Ð±ÑÐµÐºÑÐ°Ñ",
-      "description": "Ð ÐµÐ°Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½ÑÐµ Ð¿ÑÐ¾ÐµÐºÑÑ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ Ñ Ð¸Ð·Ð¼ÐµÑÐµÐ½Ð½Ð¾Ð¹ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸ÐµÐ¹. ÐÑÑÑÐ¶Ð½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¾Ñ Ð´Ð»Ñ ÑÑÐ¾Ð»Ð¾Ð²Ð¾Ð¹. Ð£ÑÐ¾ÑÐ½Ð¸ÑÐµ ÑÐµÐ½Ñ Ð¸ ÑÑÐ¾ÐºÐ¸ Ð¿Ð¾ÑÑÐ°Ð²ÐºÐ¸.",
-      "excerpt": "Ð ÐµÐ°Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½ÑÐµ Ð¿ÑÐ¾ÐµÐºÑÑ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ Ñ Ð¸Ð·Ð¼ÐµÑÐµÐ½Ð½Ð¾Ð¹ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸ÐµÐ¹. ÐÑÑÑÐ¶Ð½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¾Ñ Ð´Ð»Ñ ÑÑÐ¾Ð»Ð¾Ð²Ð¾Ð¹. Ð£ÑÐ¾ÑÐ½Ð¸ÑÐµ ÑÐµÐ½Ñ Ð¸ ÑÑÐ¾ÐºÐ¸ Ð¿Ð¾ÑÑÐ°Ð²ÐºÐ¸.",
-      "image": "https://www.aicooks-dckv.net/assets/img/original/case-wyndham-hotel.jpg"
-    },
-    {
-      "domain": "www.aicooks-dckv.net",
-      "url": "https://www.aicooks-dckv.net/cases/",
-      "title": "ÐÐµÐ¹ÑÑ Ð¸ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ | AICOOKS DCKV",
-      "h1": "ÐÐµÐ¹ÑÑ Ð¸ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ",
-      "description": "ÐÐ±Ð¾ÑÑÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð¸ ÑÐµÑÐµÐ½Ð¸Ñ AICOOKS DCKV: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¾ÑÐ½ÐµÑÐ³Ð¸Ð¸ Ð½Ð° Ð²ÑÑÑÐ¶ÐºÐµ 50â80 % Ð¸ Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑÑÑÐ°. Ð£ÑÐ¾ÑÐ½Ð¸ÑÐµ ÑÐµÐ½Ñ Ð¸ ÑÑÐ¾ÐºÐ¸ Ð¿Ð¾ÑÑÐ°Ð²ÐºÐ¸.",
-      "excerpt": "ÐÐ±Ð¾ÑÑÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð¸ ÑÐµÑÐµÐ½Ð¸Ñ AICOOKS DCKV: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¾ÑÐ½ÐµÑÐ³Ð¸Ð¸ Ð½Ð° Ð²ÑÑÑÐ¶ÐºÐµ 50â80 % Ð¸ Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑÑÑÐ°. Ð£ÑÐ¾ÑÐ½Ð¸ÑÐµ ÑÐµÐ½Ñ Ð¸ ÑÑÐ¾ÐºÐ¸ Ð¿Ð¾ÑÑÐ°Ð²ÐºÐ¸.",
-      "image": "https://www.aicooks-dckv.net/assets/img/seo/skhema-zonirovaniya-vytyazhki-dckv.png"
-    },
-    {
-      "domain": "www.aicooks-dckv.net",
-      "url": "https://www.aicooks-dckv.net/cases/sheraton-yiyang-measured/",
-      "title": "Four Points by Sheraton Yiyang: ÑÐµÑÑÑ ÐºÑÑÐ¾Ð½Ñ, ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ 71â82 % | AICOOKS DCKV",
-      "h1": "Four Points by Sheraton Yiyang: ÑÐµÑÑÑ ÐºÑÑÐ¾Ð½Ñ, ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ 71â82 %",
-      "description": "Ð ÐµÐ°Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½ÑÐµ Ð¿ÑÐ¾ÐµÐºÑÑ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ Ñ Ð¸Ð·Ð¼ÐµÑÐµÐ½Ð½Ð¾Ð¹ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸ÐµÐ¹. ÐÑÑÑÐ¶Ð½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¾Ñ: ÐºÑÐ¿Ð¸ÑÑ. Ð£ÑÐ¾ÑÐ½Ð¸ÑÐµ ÑÐµÐ½Ñ Ð¸ ÑÑÐ¾ÐºÐ¸ Ð¿Ð¾ÑÑÐ°Ð²ÐºÐ¸.",
-      "excerpt": "Ð ÐµÐ°Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½ÑÐµ Ð¿ÑÐ¾ÐµÐºÑÑ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ Ñ Ð¸Ð·Ð¼ÐµÑÐµÐ½Ð½Ð¾Ð¹ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸ÐµÐ¹. ÐÑÑÑÐ¶Ð½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¾Ñ: ÐºÑÐ¿Ð¸ÑÑ. Ð£ÑÐ¾ÑÐ½Ð¸ÑÐµ ÑÐµÐ½Ñ Ð¸ ÑÑÐ¾ÐºÐ¸ Ð¿Ð¾ÑÑÐ°Ð²ÐºÐ¸.",
-      "image": "https://www.aicooks-dckv.net/assets/img/seo/otel-yiyang-shereaton-four-points.jpg"
-    },
-    {
-      "domain": "www.aicooks-dckv.net",
-      "url": "https://www.aicooks-dckv.net/cases/wyndham-measured/",
-      "title": "Wyndham Grand Hotel Anhua: ÑÐµÑÑÑ ÐºÑÑÐ¾Ð½Ñ, Ð·Ð°Ð¼ÐµÑÑ Ð² ÐºÐÑÂ·Ñ | AICOOKS DCKV",
-      "h1": "Wyndham Grand Hotel Anhua: ÑÐµÑÑÑ ÐºÑÑÐ¾Ð½Ñ, Ð·Ð°Ð¼ÐµÑÑ Ð² ÐºÐÑÂ·Ñ",
-      "description": "Ð ÐµÐ°Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½ÑÐµ Ð¿ÑÐ¾ÐµÐºÑÑ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ Ñ Ð¸Ð·Ð¼ÐµÑÐµÐ½Ð½Ð¾Ð¹ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸ÐµÐ¹: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¾ÑÐ½ÐµÑÐ³Ð¸Ð¸ Ð½Ð° Ð²ÑÑÑÐ¶ÐºÐµ 50â80 % Ð¸ Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑÑÑÐ°. Ð Ð°ÑÑÑÐ¸ÑÐ°Ð¹ÑÐµ.",
-      "excerpt": "Ð ÐµÐ°Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½ÑÐµ Ð¿ÑÐ¾ÐµÐºÑÑ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ Ñ Ð¸Ð·Ð¼ÐµÑÐµÐ½Ð½Ð¾Ð¹ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸ÐµÐ¹: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¾ÑÐ½ÐµÑÐ³Ð¸Ð¸ Ð½Ð° Ð²ÑÑÑÐ¶ÐºÐµ 50â80 % Ð¸ Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑÑÑÐ°. Ð Ð°ÑÑÑÐ¸ÑÐ°Ð¹ÑÐµ.",
-      "image": "https://www.aicooks-dckv.net/assets/img/original/case-wyndham-hotel.jpg"
-    },
-    {
-      "domain": "www.aicooks-dckv.net",
       "url": "https://www.aicooks-dckv.net/products/",
-      "title": "ÐÐ±Ð¾ÑÑÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ Ð¸Ð½ÑÐµÐ»Ð»ÐµÐºÑÑÐ°Ð»ÑÐ½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ | AICOOKS DCKV",
-      "h1": "ÐÐ±Ð¾ÑÑÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ Ð¸Ð½ÑÐµÐ»Ð»ÐµÐºÑÑÐ°Ð»ÑÐ½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸",
-      "description": "ÐÐ±Ð¾ÑÑÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ Ð¿ÑÐ¸ÑÐ¾ÑÐ½Ð¾-Ð²ÑÑÑÐ¶Ð½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸. ÐÐ»Ñ ÐºÑÑÐ½Ð¸ ÑÐµÑÑÐ¾ÑÐ°Ð½Ð°. ÐÐ°Ð¿ÑÐ¾ÑÐ¸ÑÐµ ÐºÐ¾Ð¼Ð¼ÐµÑÑÐµÑÐºÐ¾Ðµ Ð¿ÑÐµÐ´Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ.",
-      "excerpt": "ÐÐ±Ð¾ÑÑÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ Ð¿ÑÐ¸ÑÐ¾ÑÐ½Ð¾-Ð²ÑÑÑÐ¶Ð½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸. ÐÐ»Ñ ÐºÑÑÐ½Ð¸ ÑÐµÑÑÐ¾ÑÐ°Ð½Ð°. ÐÐ°Ð¿ÑÐ¾ÑÐ¸ÑÐµ ÐºÐ¾Ð¼Ð¼ÐµÑÑÐµÑÐºÐ¾Ðµ Ð¿ÑÐµÐ´Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ.",
+      "title": "Оборудование для интеллектуальной вентиляции кухни | AICOOKS DCKV",
+      "h1": "Оборудование для интеллектуальной вентиляции кухни",
+      "description": "Оборудование для приточно-вытяжной вентиляции кухни. Для кухни ресторана. Запросите коммерческое предложение.",
+      "excerpt": "Оборудование для приточно-вытяжной вентиляции кухни. Для кухни ресторана. Запросите коммерческое предложение.",
       "image": "https://www.aicooks-dckv.net/assets/img/original/dckv-control-cabinet.jpg"
     },
     {
       "domain": "www.aicooks-dckv.net",
       "url": "https://www.aicooks-dckv.net/solutions/",
-      "title": "Ð ÐµÑÐµÐ½Ð¸Ñ Ð¿Ð¾Ð´ Ð²Ð°ÑÑ ÐºÑÑÐ½Ñ Ð¸ Ð²Ð°Ñ Ð±Ð¸Ð·Ð½ÐµÑ | AICOOKS DCKV",
-      "h1": "Ð ÐµÑÐµÐ½Ð¸Ñ Ð¿Ð¾Ð´ Ð²Ð°ÑÑ ÐºÑÑÐ½Ñ Ð¸ Ð²Ð°Ñ Ð±Ð¸Ð·Ð½ÐµÑ",
-      "description": "Ð ÐµÑÐµÐ½Ð¸Ñ Ð¿Ð¾ ÑÐ½ÐµÑÐ³Ð¾ÑÐ±ÐµÑÐµÐ¶ÐµÐ½Ð¸Ñ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸: Ð´Ð°ÑÑÐ¸ÐºÐ¸ Ð´ÑÐ¼Ð° Ð¸ ÑÐµÐ¿Ð»Ð°, Ð¿ÑÐµÐ¾Ð±ÑÐ°Ð·Ð¾Ð²Ð°ÑÐµÐ»Ñ ÑÐ°ÑÑÐ¾ÑÑ Ð¸ Ð²Ð¾Ð·Ð´ÑÑÐ½ÑÐµ Ð·Ð°ÑÐ»Ð¾Ð½ÐºÐ¸ Ð² Ð¾Ð´Ð½Ð¾Ð¼ ÑÐºÐ°ÑÑ. ÐÐ°Ð¿ÑÐ¾ÑÐ¸ÑÐµ ÑÐ°ÑÑÑÑ.",
-      "excerpt": "Ð ÐµÑÐµÐ½Ð¸Ñ Ð¿Ð¾ ÑÐ½ÐµÑÐ³Ð¾ÑÐ±ÐµÑÐµÐ¶ÐµÐ½Ð¸Ñ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸: Ð´Ð°ÑÑÐ¸ÐºÐ¸ Ð´ÑÐ¼Ð° Ð¸ ÑÐµÐ¿Ð»Ð°, Ð¿ÑÐµÐ¾Ð±ÑÐ°Ð·Ð¾Ð²Ð°ÑÐµÐ»Ñ ÑÐ°ÑÑÐ¾ÑÑ Ð¸ Ð²Ð¾Ð·Ð´ÑÑÐ½ÑÐµ Ð·Ð°ÑÐ»Ð¾Ð½ÐºÐ¸ Ð² Ð¾Ð´Ð½Ð¾Ð¼ ÑÐºÐ°ÑÑ. ÐÐ°Ð¿ÑÐ¾ÑÐ¸ÑÐµ ÑÐ°ÑÑÑÑ.",
+      "title": "Решения под вашу кухню и ваш бизнес | AICOOKS DCKV",
+      "h1": "Решения под вашу кухню и ваш бизнес",
+      "description": "Решения по энергосбережению вентиляции кухни: датчики дыма и тепла, преобразователь частоты и воздушные заслонки в одном шкафу. Запросите расчёт.",
+      "excerpt": "Решения по энергосбережению вентиляции кухни: датчики дыма и тепла, преобразователь частоты и воздушные заслонки в одном шкафу. Запросите расчёт.",
       "image": "https://www.aicooks-dckv.net/assets/img/original/case-mall.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/oem/",
+      "title": "OEM и ODM для производителей оборудования | AICOOKS DCKV",
+      "h1": "OEM и ODM для производителей оборудования",
+      "description": "Производитель систем вентиляции кухонь AICOOKS DCKV. Диспетчеризация bms для гостиницы. Запросите коммерческое предложение.",
+      "excerpt": "Производитель систем вентиляции кухонь AICOOKS DCKV. Диспетчеризация bms для гостиницы. Запросите коммерческое предложение.",
+      "image": "https://www.aicooks-dckv.net/assets/img/crop/crop-smart-hood-controller.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/truly/parameter-display/",
+      "title": "Отображение параметров на контроллере Truly | AICOOKS DCKV",
+      "h1": "Отображение параметров на контроллере Truly",
+      "description": "Система управления вытяжной вентиляцией кухни. Для кухни ресторана. Уточните цену и сроки поставки.",
+      "excerpt": "Система управления вытяжной вентиляцией кухни. Для кухни ресторана. Уточните цену и сроки поставки.",
+      "image": "https://www.aicooks-dckv.net/assets/img/seo/avtomaticheskaya-ventilyaciya-dckv-polnostyu.png"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/truly/premium/applications/",
+      "title": "Применение Truly Premium JZ: отели, открытые кухни, интеграция с BMS | AICOOKS DCKV",
+      "h1": "Применение Truly Premium | Для объектов, где к контроллеру предъявляют больше требований.",
+      "description": "Отели и курорты, открытые и демонстрационные кухни, банкетные залы, работа по расписанию, интеграция с инженерными системами через RS485, GPRS, реле и дискретные входы.",
+      "excerpt": "Система управления вытяжной вентиляцией кухни. Что такое dckv. Уточните цену и сроки поставки.",
+      "image": "https://www.aicooks-dckv.net/assets/img/crop/crop-truly-premium.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/products/control-cabinet/",
+      "title": "Шкаф управления DCKV | AICOOKS DCKV",
+      "h1": "Шкаф управления DCKV",
+      "description": "Оборудование для приточно-вытяжной вентиляции кухни: экономия электроэнергии на вытяжке 50–80 % и окупаемость 12–24 месяца. Рассчитайте экономию.",
+      "excerpt": "Оборудование для приточно-вытяжной вентиляции кухни: экономия электроэнергии на вытяжке 50–80 % и окупаемость 12–24 месяца. Рассчитайте экономию.",
+      "image": "https://www.aicooks-dckv.net/assets/img/original/dckv-control-cabinet.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/products/smart-controller/",
+      "title": "Контроллер Truly | AICOOKS DCKV",
+      "h1": "Контроллер Truly",
+      "description": "Оборудование для приточно-вытяжной вентиляции кухни. Воздушная заслонка: купить. Рассчитайте экономию.",
+      "excerpt": "Оборудование для приточно-вытяжной вентиляции кухни. Воздушная заслонка: купить. Рассчитайте экономию.",
+      "image": "https://www.aicooks-dckv.net/assets/img/crop/crop-truly-smart-controller.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/products/damper/",
+      "title": "Электрическая воздушная заслонка | AICOOKS DCKV",
+      "h1": "Электрическая воздушная заслонка",
+      "description": "Оборудование для приточно-вытяжной вентиляции кухни. Шкаф автоматики вентиляции: купить. Рассчитайте экономию.",
+      "excerpt": "Оборудование для приточно-вытяжной вентиляции кухни. Шкаф автоматики вентиляции: купить. Рассчитайте экономию.",
+      "image": "https://www.aicooks-dckv.net/assets/img/original/dckv-motorized-damper.png"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/products/smoke-sensor/",
+      "title": "Датчик дыма и пара | AICOOKS DCKV",
+      "h1": "Датчик дыма и пара",
+      "description": "Оборудование для приточно-вытяжной вентиляции кухни: расчёт воздухообмена по фактической нагрузке горячего цеха без потери тяги. Рассчитайте экономию.",
+      "excerpt": "Оборудование для приточно-вытяжной вентиляции кухни: расчёт воздухообмена по фактической нагрузке горячего цеха без потери тяги. Рассчитайте экономию.",
+      "image": "https://www.aicooks-dckv.net/assets/img/original/dckv-smoke-sensor.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/products/heat-sensor/",
+      "title": "Термический датчик | AICOOKS DCKV",
+      "h1": "Термический датчик",
+      "description": "Оборудование для приточно-вытяжной вентиляции кухни. Вытяжной вентилятор: купить. Запросите коммерческое предложение.",
+      "excerpt": "Оборудование для приточно-вытяжной вентиляции кухни. Вытяжной вентилятор: купить. Запросите коммерческое предложение.",
+      "image": "https://www.aicooks-dckv.net/assets/img/original/dckv-smoke-sensor.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/products/uv-module/",
+      "title": "Модуль управления УФ-лампами | AICOOKS DCKV",
+      "h1": "Модуль управления УФ-лампами",
+      "description": "Оборудование для приточно-вытяжной вентиляции кухни: экономия электроэнергии на вытяжке 50–80 % и окупаемость 12–24 месяца. Запросите расчёт.",
+      "excerpt": "Оборудование для приточно-вытяжной вентиляции кухни: экономия электроэнергии на вытяжке 50–80 % и окупаемость 12–24 месяца. Запросите расчёт.",
+      "image": "https://www.aicooks-dckv.net/assets/img/crop/crop-truly-premium-silver.jpg"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "url": "https://www.hedycomputer.com/blog/brand-authorization-oem.html",
+      "title": "Brand authorisation in OEM manufacturing: why it matters | HEDY",
+      "h1": "Brand authorisation in OEM manufacturing: why it matters",
+      "description": "Why brand authorisation matters in cross-border OEM supply, the three brand positions, and what to check before tooling starts.",
+      "excerpt": "Why brand authorisation matters in cross-border OEM supply, the three brand positions, and what to check before tooling starts.",
+      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "url": "https://www.hedycomputer.com/blog/incoterms-for-oem-buyers.html",
+      "title": "Incoterms for OEM buyers: EXW, FOB, CIF, CPT and FCR explained | HEDY",
+      "h1": "Incoterms for OEM buyers: EXW, FOB, CIF, CPT and FCR explained",
+      "description": "What EXW, FOB, CIF, CPT and FCR mean in practice for an OEM hardware purchase, where cost and risk transfer, and which to choose.",
+      "excerpt": "What EXW, FOB, CIF, CPT and FCR mean in practice for an OEM hardware purchase, where cost and risk transfer, and which to choose.",
+      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "url": "https://www.hedycomputer.com/blog/oem-odm-difference.html",
+      "title": "OEM vs ODM: what the difference means for your project | HEDY",
+      "h1": "OEM vs ODM: what the difference means for your project",
+      "description": "The practical difference between OEM and ODM manufacturing, how tooling, IP and cost differ, and how to decide which you need.",
+      "excerpt": "The practical difference between OEM and ODM manufacturing, how tooling, IP and cost differ, and how to decide which you need.",
+      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
     },
     {
       "domain": "www.hedycomputer.com",
@@ -270,16 +450,7 @@
       "title": "About HEDY | OEM ODM & EMS Manufacturer in Guangzhou",
       "h1": "One group. Four manufacturing divisions.",
       "description": "HEDY is an OEM/ODM and EMS manufacturer in Guangzhou with four divisions: computing, display and touch, power and networking, and manufacturing services.",
-      "excerpt": "HEDY is a hardware manufacturer in Guangzhou. We build computing products, display and touch terminals, power and networking equipment, and provide EMS and PCBA services â all from one industrial park, under one quality system.",
-      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
-    },
-    {
-      "domain": "www.hedycomputer.com",
-      "url": "https://www.hedycomputer.com/computing/index.html",
-      "title": "HEDY Computing | Mini PC, All-in-One, Laptop, Industrial PC OEM",
-      "h1": "Computing products, built on our own lines.",
-      "description": "HEDY computing products: mini PC, all-in-one PC, laptop, desktop, industrial panel PC, workstation and server platforms. OEM and ODM manufacturing in Guangzhou.",
-      "excerpt": "Mini PCs, all-in-one desktops, laptops, tower desktops, industrial panel PCs, workstations and server platforms. OEM and ODM for brand owners, integrators and project contractors.",
+      "excerpt": "HEDY is a hardware manufacturer in Guangzhou. We build computing products, display and touch terminals, power and networking equipment, and provide EMS and PCBA services — all from one industrial park, under one quality system.",
       "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
     },
     {
@@ -334,6 +505,24 @@
       "h1": "Mini PC & AI Host",
       "description": "Mini PC and compact AI host manufacturing at HEDY: x86 platforms, 0.5 to 2 litre chassis, VESA mounting, OEM branding and custom configurations.",
       "excerpt": "Compact x86 desktops and edge AI hosts. Small enough to mount behind a display, configurable enough to be a product line.",
+      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "url": "https://www.hedycomputer.com/computing/server.html",
+      "title": "Server Platforms OEM / ODM | Rack and Tower | HEDY",
+      "h1": "Server",
+      "description": "Rack and tower server platforms from HEDY for data centre, research and enterprise deployment. Built and tested on our own lines.",
+      "excerpt": "Rack and tower compute platforms for data centre, enterprise and research deployment.",
+      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "url": "https://www.hedycomputer.com/computing/workstation.html",
+      "title": "Workstation OEM / ODM | Compute Platforms | HEDY",
+      "h1": "Workstation",
+      "description": "Workstation platforms from HEDY for design, simulation and research. Configured to your workload and built on our own production lines.",
+      "excerpt": "Compute platforms for design, simulation and research workloads.",
       "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
     }
   ]

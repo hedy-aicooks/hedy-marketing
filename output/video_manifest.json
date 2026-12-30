@@ -1,0 +1,17 @@
+{
+  "title": "HEDY HD700 Smart Drives",
+  "duration_sec": 15.55,
+  "voice": "en-US-GuyNeural",
+  "videos": [
+    {
+      "aspect": "9:16",
+      "file": "C:\\Users\\Administrator\\WorkBuddy\\2026-12-30-10-02-16\\hedy-marketing\\output\\HEDY_HD700_Smart_Drives_9x16.mp4",
+      "size_mb": 0.65
+    },
+    {
+      "aspect": "16:9",
+      "file": "C:\\Users\\Administrator\\WorkBuddy\\2026-12-30-10-02-16\\hedy-marketing\\output\\HEDY_HD700_Smart_Drives_16x9.mp4",
+      "size_mb": 0.61
+    }
+  ]
+}

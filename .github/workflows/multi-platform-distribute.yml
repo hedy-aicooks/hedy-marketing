@@ -1,0 +1,73 @@
+name: Staggered multi-platform distribution (official APIs)
+
+on:
+  schedule:
+    - cron: '0 8 * * *'
+    - cron: '0 13 * * *'
+    - cron: '0 18 * * *'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Time slot'
+        type: choice
+        options: ['morning', 'noon', 'evening', 'all']
+        default: 'all'
+      approve:
+        description: 'Publish for real (requires official secrets)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hedy-distribute
+  cancel-in-progress: false
+
+jobs:
+  distribute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install API dependencies
+        run: pip install -q requests google-api-python-client google-auth-oauthlib
+
+      - name: Run staggered distribution
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          META_GRAPH_VERSION: ${{ secrets.META_GRAPH_VERSION || 'v27.0' }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_AUTHOR_URN: ${{ secrets.LINKEDIN_AUTHOR_URN }}
+          YOUTUBE_CLIENT_SECRETS: ${{ secrets.YOUTUBE_CLIENT_SECRETS }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          ZALO_OA_TOKEN: ${{ secrets.ZALO_OA_TOKEN }}
+          VK_ACCESS_TOKEN: ${{ secrets.VK_ACCESS_TOKEN }}
+          VK_OWNER_ID: ${{ secrets.VK_OWNER_ID }}
+          APPROVE_PUBLISH: ${{ inputs.approve && '1' || secrets.APPROVE_PUBLISH || '0' }}
+        run: |
+          SLOT="${{ inputs.slot }}"
+          if [ -z "$SLOT" ]; then
+            H=$(date -u +%H)
+            if [ "$H" -lt 12 ]; then SLOT=morning
+            elif [ "$H" -lt 17 ]; then SLOT=noon
+            else SLOT=evening; fi
+          fi
+          python scripts/distribute.py --slot "$SLOT"
+
+      - name: Upload distribution ledger
+        uses: actions/upload-artifact@v4
+        with:
+          name: hedy-distribution-${{ github.run_number }}
+          path: |
+            output/distribution_report.json
+            output/distribution_report.html
+          retention-days: 30

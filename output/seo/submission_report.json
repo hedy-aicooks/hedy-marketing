@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-30T09:53:23.345877+00:00",
+  "submit": false,
+  "domains": {
+    "www.aicooks-dckv.net": {
+      "sitemap_urls": 820,
+      "faq_items": 3
+    }
+  },
+  "submissions": [
+    {
+      "domain": "www.aicooks-dckv.net",
+      "sitemap": "https://www.aicooks-dckv.net/sitemap.xml",
+      "google": "dry-run",
+      "bing": "dry-run",
+      "yandex": "dry-run"
+    }
+  ]
+}

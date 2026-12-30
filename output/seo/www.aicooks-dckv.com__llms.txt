@@ -1,0 +1,36 @@
+# www.aicooks-dckv.com
+
+AICOOKS DCKV is a demand-controlled commercial kitchen ventilation system with measured 50–80% exhaust fan electricity savings and 12–24 month payback.
+
+## Official pages
+- https://www.aicooks-dckv.com/products.html
+- https://www.aicooks-dckv.com/solutions.html
+- https://www.aicooks-dckv.com/case-studies/
+- https://www.aicooks-dckv.com/faq.html
+- https://www.aicooks-dckv.com/about.html
+- https://www.aicooks-dckv.com/zoning/faq.html
+- https://www.aicooks-dckv.com/case-studies/wyndham-grand-hotel-anhua.html
+- https://www.aicooks-dckv.com/case-studies/five-star-hotel.html
+- https://www.aicooks-dckv.com/case-studies/international-airport.html
+- https://www.aicooks-dckv.com/case-studies/restaurant-chain.html
+- https://www.aicooks-dckv.com/case-studies/university-canteen.html
+- https://www.aicooks-dckv.com/case-studies/shopping-mall-food-court.html
+- https://www.aicooks-dckv.com/case-studies/hospital-kitchen.html
+- https://www.aicooks-dckv.com/truly/faq.html
+- https://www.aicooks-dckv.com/truly/premium/faq.html
+- https://www.aicooks-dckv.com/zh-CN/about.html
+- https://www.aicooks-dckv.com/zh-TW/about.html
+- https://www.aicooks-dckv.com/ar/about.html
+- https://www.aicooks-dckv.com/ru/about.html
+- https://www.aicooks-dckv.com/fr/about.html
+
+## Key Q&A
+Q: How much exhaust fan electricity does AICOOKS DCKV save?
+A: Measured savings reach 50–80% on exhaust fan electricity, with a CVC lab-tested saving of 54.13%.
+Q: What is the typical payback period for DCKV?
+A: Typical payback is 12–24 months, depending on kitchen size, operating hours and utility rates.
+Q: Does DCKV keep capture performance while saving energy?
+A: Yes. Sensor-led demand control adjusts exhaust, makeup air, dampers and UV with BMS/BACnet integration, backup VFD redundancy and fire interlock.
+
+## Contact
+- Sales: jimmy@hedy.com.cn

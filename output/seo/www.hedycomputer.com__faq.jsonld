@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What OEM / ODM computing products does HEDY manufacture?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mini PCs and AI edge hosts, All-in-One PCs from 21.5 to 27 inch, 14–16 inch laptops, desktops, and fanless IP65 industrial panel PCs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What manufacturing services are available?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HEDY provides OEM, ODM and EMS engineering and manufacturing from Guangzhou, built to buyer specification."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which industries use HEDY industrial panel PCs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Retail POS, digital signage, kiosks, industrial automation, smart factories, healthcare, education, logistics and edge AI deployments."
+      }
+    }
+  ],
+  "about": {
+    "@type": "Organization",
+    "name": "www.hedycomputer.com",
+    "url": "https://www.hedycomputer.com/"
+  },
+  "url": "https://www.hedycomputer.com/blog/all-in-one-vs-desktop.html"
+}

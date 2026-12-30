@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What power range does the HEDY HD700 vector drive cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HD700 covers 0.4 to 400 kW and delivers 100% starting torque at 0.5 Hz, with dual CPU control and built-in PID."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does HEDY support OEM customization for machine builders?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. HEDY provides private-label branding, parameter presets, customized packaging and documentation, plus UL/CE and ISO 9001 manufacturing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which applications use HEDY variable frequency drives?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HEDY drives are applied across 16 industries including cold storage, solar pumping, water supply, rice milling, textile, dyeing, extrusion and aquaculture."
+      }
+    }
+  ],
+  "about": {
+    "@type": "Organization",
+    "name": "www.hedydrives.com",
+    "url": "https://www.hedydrives.com/"
+  },
+  "url": "https://www.hedydrives.com/"
+}

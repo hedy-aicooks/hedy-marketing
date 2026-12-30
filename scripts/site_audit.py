@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sqlite3
 import time
 from datetime import datetime, timezone
@@ -31,6 +32,8 @@ def fetch(url: str, timeout: float = 15.0, retries: int = 3) -> tuple[requests.R
     for attempt in range(retries):
         try:
             r = requests.get(url, headers=HEADERS, timeout=timeout, allow_redirects=True)
+            if "charset" not in r.headers.get("Content-Type", "").lower():
+                r.encoding = "utf-8"
             if 500 <= r.status_code < 600 and attempt < retries - 1:
                 time.sleep(1.0 + attempt)
                 continue
@@ -104,8 +107,16 @@ def audit_domain(domain: str, max_pages: int) -> tuple[dict, list[dict]]:
     llms, _ = fetch(f"https://{domain}/llms.txt")
     sitemap_urls = []
     if sitemap and sitemap.ok:
-        sitemap_urls = [line.strip() for line in sitemap.text.splitlines() if "<loc>" in line]
-        sitemap_urls = [u.replace("<loc>", "").replace("</loc>", "").strip() for u in sitemap_urls]
+        sitemap_urls = [u.strip() for u in
+                        re.findall(r"<loc>\s*(.*?)\s*</loc>", sitemap.text)]
+        if "<sitemapindex" in sitemap.text:
+            expanded = []
+            for sub in sitemap_urls[:20]:
+                sub_r, _ = fetch(sub)
+                if sub_r and sub_r.ok and "<sitemapindex" not in sub_r.text:
+                    expanded.extend(u.strip() for u in
+                                    re.findall(r"<loc>\s*(.*?)\s*</loc>", sub_r.text))
+            sitemap_urls = expanded
 
     candidates = [u for u in sitemap_urls if urlparse(u).netloc == domain]
     if not candidates:

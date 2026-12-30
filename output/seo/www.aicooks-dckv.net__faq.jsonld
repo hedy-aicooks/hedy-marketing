@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Какую экономию электроэнергии обеспечивает AICOOKS DCKV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Замеренная экономия электроэнергии вытяжных вентиляторов составляет 50–80%; лабораторный результат CVC — 54,13%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Каков срок окупаемости системы DCKV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Типичный срок окупаемости — 12–24 месяца в зависимости от объекта и тарифов на электроэнергию."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сохраняется ли качество вытяжки при экономии?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. Датчики реального времени управляют вытяжкой, притоком, клапанами и UV, с интеграцией BMS/BACnet и резервированием VFD."
+      }
+    }
+  ],
+  "about": {
+    "@type": "Organization",
+    "name": "www.aicooks-dckv.net",
+    "url": "https://www.aicooks-dckv.net/"
+  },
+  "url": "https://www.aicooks-dckv.net/"
+}

@@ -1,4 +1,4 @@
-name: Weekly SEO / GEO audit (zero local load, zero model credits)
+name: Weekly SEO / GEO audit and sitemap submission (zero local load, zero model credits)
 
 on:
   schedule:
@@ -11,20 +11,32 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
       - name: Install lightweight dependencies
         run: pip install -q requests beautifulsoup4 lxml
       - name: Run technical SEO and GEO audit
         run: python scripts/site_audit.py --max-pages 12
+      - name: Generate FAQ / JSON-LD / llms.txt / Russian localization and submit sitemaps
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+          YANDEX_WEBMASTER_TOKEN: ${{ secrets.YANDEX_WEBMASTER_TOKEN }}
+          YANDEX_WEBMASTER_UID: ${{ secrets.YANDEX_WEBMASTER_UID }}
+        run: python scripts/seo_geo_loop.py --submit
       - name: Publish report artifact
         uses: actions/upload-artifact@v4
         with:
           name: hedy-audit-report
           path: |
             output/audit_report.html
+            output/seo/**
             data/audit_results.json
           retention-days: 30

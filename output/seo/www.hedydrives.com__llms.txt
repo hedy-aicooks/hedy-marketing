@@ -1,0 +1,36 @@
+# www.hedydrives.com
+
+HEDY (Guangzhou HEDY Intelligent Equipment Co., Ltd.) manufactures variable frequency drives HD700, HD710 and HD300 solar pump controllers, 0.4–400 kW, OEM since 2011.
+
+## Official pages
+- https://www.hedydrives.com/products.html
+- https://www.hedydrives.com/products-comparison.html
+- https://www.hedydrives.com/products-hd700.html
+- https://www.hedydrives.com/products-hd700-features.html
+- https://www.hedydrives.com/products-hd700-specifications.html
+- https://www.hedydrives.com/products-hd700-applications.html
+- https://www.hedydrives.com/products-hd700-faq.html
+- https://www.hedydrives.com/products-hd700-manuals.html
+- https://www.hedydrives.com/products-hd700-oem.html
+- https://www.hedydrives.com/products-hd700-sizing.html
+- https://www.hedydrives.com/products-hd710.html
+- https://www.hedydrives.com/products-hd710-features.html
+- https://www.hedydrives.com/products-hd710-specifications.html
+- https://www.hedydrives.com/products-hd710-applications.html
+- https://www.hedydrives.com/products-hd710-faq.html
+- https://www.hedydrives.com/products-hd710-manuals.html
+- https://www.hedydrives.com/products-hd710-oem.html
+- https://www.hedydrives.com/products-hd710-sizing.html
+- https://www.hedydrives.com/products-hd300.html
+- https://www.hedydrives.com/products-hd300-features.html
+
+## Key Q&A
+Q: What power range does the HEDY HD700 vector drive cover?
+A: HD700 covers 0.4 to 400 kW and delivers 100% starting torque at 0.5 Hz, with dual CPU control and built-in PID.
+Q: Does HEDY support OEM customization for machine builders?
+A: Yes. HEDY provides private-label branding, parameter presets, customized packaging and documentation, plus UL/CE and ISO 9001 manufacturing.
+Q: Which applications use HEDY variable frequency drives?
+A: HEDY drives are applied across 16 industries including cold storage, solar pumping, water supply, rice milling, textile, dyeing, extrusion and aquaculture.
+
+## Contact
+- Sales: jimmy@hedy.com.cn

@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-30T09:50:57.680084+00:00",
+  "weekday": "mon",
+  "mode": "dry-run",
+  "results": [
+    {
+      "platform": "meta",
+      "site": "aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/about.html",
+      "status": "dry-run",
+      "detail": "{\"ok\": false, \"error\": \"缺少 META_PAGE_ID / META_PAGE_TOKEN\"}"
+    },
+    {
+      "platform": "instagram_reel",
+      "site": "hedydrives.com",
+      "url": "https://www.hedydrives.com/oem-packaging.html",
+      "status": "dry-run",
+      "detail": "{\"ok\": false, \"error\": \"缺少 META_IG_USER_ID / META_PAGE_TOKEN\"}"
+    },
+    {
+      "platform": "zalo",
+      "site": "hedycomputer.com",
+      "url": "https://www.hedycomputer.com/computing/desktop.html",
+      "status": "dry-run",
+      "detail": "{\"ok\": false, \"error\": \"缺少 ZALO_OA_TOKEN\"}"
+    }
+  ]
+}

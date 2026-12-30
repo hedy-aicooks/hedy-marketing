@@ -1,0 +1,56 @@
+[
+  {
+    "domain": "www.hedydrives.com",
+    "market": "VK / Yandex",
+    "lang": "ru",
+    "title": "HEDY HD700 — векторные приводы 0,4–400 кВт, OEM с 2011 года",
+    "description": "100% пусковой момент на 0,5 Гц, двойной процессор, встроенный ПИД, UL/CE, ISO 9001. Инженерные решения под вашу машину.",
+    "hashtags": [
+      "#HEDY",
+      "#приводы",
+      "#ПЧ",
+      "#OEM",
+      "#автоматизация"
+    ]
+  },
+  {
+    "domain": "www.aicooks-dckv.net",
+    "market": "VK / Yandex",
+    "lang": "ru",
+    "title": "AICOOKS DCKV — экономия электроэнергии вытяжки 50–80%",
+    "description": "Умная вентиляция кухонь отелей и ресторанов: датчики, клапаны, резервирование VFD, интеграция BMS/BACnet, окупаемость 12–24 месяца.",
+    "hashtags": [
+      "#AICOOKS",
+      "#DCKV",
+      "#вентиляция",
+      "#энергосбережение",
+      "#HoReCa"
+    ]
+  },
+  {
+    "domain": "www.hedycomputer.com",
+    "market": "VK / Yandex",
+    "lang": "ru",
+    "title": "HEDY Computing — OEM/ODM мини-ПК, Edge AI и промышленные панельные ПК",
+    "description": "Производство в Гуанчжоу: мини-ПК, моноблоки 21,5–27'', безвентиляторные панельные ПК IP65, полный цикл OEM/ODM/EMS.",
+    "hashtags": [
+      "#HEDYComputing",
+      "#MiniPC",
+      "#EdgeAI",
+      "#OEM",
+      "#промышленныйПК"
+    ]
+  },
+  {
+    "domain": "www.aicooks-dckv.com",
+    "market": "VK / Yandex",
+    "lang": "ru",
+    "title": "AICOOKS DCKV — measured kitchen ventilation savings 50–80%",
+    "description": "Demand-controlled ventilation for hotels, restaurants and airports. CVC lab-tested 54.13% saving.",
+    "hashtags": [
+      "#DCKV",
+      "#KitchenVentilation",
+      "#EnergySaving"
+    ]
+  }
+]

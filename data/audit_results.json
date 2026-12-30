@@ -1,0 +1,340 @@
+{
+  "generated_at": "2026-12-30T03:23:12.941393+00:00",
+  "sites": [
+    {
+      "domain": "www.hedydrives.com",
+      "status": 200,
+      "elapsed_ms": 23723,
+      "title": "HEDY | OEM VFDs & Solar Pump Controllers for Industry | HEDY",
+      "description": "HEDY builds HD700 and HD710 VFDs and HD300 solar pump controllers. Application-engineered industrial drives with private label, parameter presets and retrofit support.",
+      "h1": [
+        "Drives built around your machine ."
+      ],
+      "canonical": "https://www.hedydrives.com/",
+      "og_image": "https://www.hedydrives.com/assets/img/hedyi/drive-family.png",
+      "json_ld": [],
+      "img_count": 11,
+      "img_missing_alt": 0,
+      "internal_links": 47,
+      "sitemap": 200,
+      "sitemap_urls": 2033,
+      "robots": 200,
+      "llms_txt": 0,
+      "pages_sampled": 4,
+      "health_score": 100
+    },
+    {
+      "domain": "www.aicooks-dckv.com",
+      "status": 200,
+      "elapsed_ms": 7159,
+      "title": "AICOOKS DCKV | Smart Kitchen Ventilation, Measurable Savings",
+      "description": "Demand-controlled kitchen ventilation that cuts exhaust fan electricity by 50â80%. AI sensors, VFD control and dampers retrofit to existing hoods. UL and CE certified.",
+      "h1": [
+        "All fans that auto adapt to kitchen working load ON DEMAND."
+      ],
+      "canonical": "https://www.aicooks-dckv.com/",
+      "og_image": "https://www.aicooks-dckv.com/assets/images/og-image.jpg",
+      "json_ld": [],
+      "img_count": 7,
+      "img_missing_alt": 0,
+      "internal_links": 89,
+      "sitemap": 200,
+      "sitemap_urls": 1456,
+      "robots": 200,
+      "llms_txt": 0,
+      "pages_sampled": 8,
+      "health_score": 100
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "status": 200,
+      "elapsed_ms": 2628,
+      "title": "ÐÐ½ÑÐµÐ»Ð»ÐµÐºÑÑÐ°Ð»ÑÐ½Ð°Ñ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ñ ÐºÑÑÐ½Ð¸: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ 50â80 % | DCKV",
+      "description": "Ð Ð°ÑÑÑÐ¸ÑÐ°Ð¹ÑÐµ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ Ð²ÑÑÑÐ¶ÐºÐ¸ Ð±ÐµÑÐ¿Ð»Ð°ÑÐ½Ð¾: DCKV Ð¼ÐµÐ½ÑÐµÑ ÑÐºÐ¾ÑÐ¾ÑÑÑ Ð¿Ð¾ Ð³Ð¾ÑÐ¾Ð²ÐºÐµ ÐºÑÑÐ½Ð¸, Ð´Ð°ÑÑÐ¸ÐºÐ¸ ÑÐµÐ¿Ð»Ð° Ð¸ Ð´ÑÐ¼Ð°, ÑÐ°ÑÑÐ¾ÑÐ½ÑÐµ Ð¿ÑÐ¸Ð²Ð¾Ð´Ñ, Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑ.",
+      "h1": [
+        "ÐÐ½ÑÐµÐ»Ð»ÐµÐºÑÑÐ°Ð»ÑÐ½Ð°Ñ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ñ ÐºÑÑÐ½Ð¸: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¸ÑÐµÑÑÐ²Ð° 50â80 %"
+      ],
+      "canonical": "https://www.aicooks-dckv.net/",
+      "og_image": "https://www.aicooks-dckv.net/assets/img/seo/shkafy-upravleniya-dckv-kuhnya.png",
+      "json_ld": [],
+      "img_count": 4,
+      "img_missing_alt": 0,
+      "internal_links": 60,
+      "sitemap": 200,
+      "sitemap_urls": 9,
+      "robots": 200,
+      "llms_txt": 200,
+      "pages_sampled": 7,
+      "health_score": 100
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "status": 200,
+      "elapsed_ms": 2411,
+      "title": "HEDY | OEM ODM Computing, Display, Power & EMS Manufacturer",
+      "description": "HEDY manufactures PCs, industrial panel PCs, touch kiosks, PoE switches and PCBA in Guangzhou. OEM/ODM and EMS with in-house SMT and DIP lines.",
+      "h1": [
+        "Computing, display and power hardware, built in one factory ."
+      ],
+      "canonical": "https://www.hedycomputer.com/",
+      "og_image": "https://www.hedycomputer.com/assets/img/og-default.jpg",
+      "json_ld": [
+        "Organization"
+      ],
+      "img_count": 11,
+      "img_missing_alt": 0,
+      "internal_links": 72,
+      "sitemap": 200,
+      "sitemap_urls": 2800,
+      "robots": 200,
+      "llms_txt": 200,
+      "pages_sampled": 8,
+      "health_score": 100
+    }
+  ],
+  "catalog": [
+    {
+      "domain": "www.hedydrives.com",
+      "url": "https://www.hedydrives.com/about.html",
+      "title": "About HEDY â Guangzhou HEDY Intelligent Equipment Co., Ltd. | HEDY",
+      "h1": "A focused drive company with a clear position.",
+      "description": "Learn about Guangzhou HEDY Intelligent Equipment: three current product families, in-house manufacturing and testing, and application-focused OEM engineering for industrial machine builders.",
+      "excerpt": "Guangzhou HEDY Intelligent Equipment Co., Ltd. designs and manufactures variable frequency drives and photovoltaic pump controllers for industrial and off-grid water applications.",
+      "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
+    },
+    {
+      "domain": "www.hedydrives.com",
+      "url": "https://www.hedydrives.com/cases.html",
+      "title": "Case Studies â HEDY Drives in OEM Machines | HEDY",
+      "h1": "Cases built from machine problems.",
+      "description": "HEDY application cases across cold storage, solar pumping, water supply, textile, stone cutting, injection moulding, extrusion, aquaculture and other industrial machines.",
+      "excerpt": "Each case describes an application challenge, the HEDY configuration and the result. No generic testimonials.",
+      "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
+    },
+    {
+      "domain": "www.hedydrives.com",
+      "url": "https://www.hedydrives.com/oem-imoticon.html",
+      "title": "Imoticon Drives â Our UK Brand â HEDY | HEDY",
+      "h1": "Imoticon Drives â Our UK Brand",
+      "description": "A proven OEM partnership: Imoticon Drives co-develops the drive hardware and firmware with HEDY and sells the ID700 series at scale in the British and European market. HEDY deliberately stays out of that market to protect the partner. HEDY supports machine builders and distributors with three stable drive platforms.",
+      "excerpt": "A proven OEM partnership: Imoticon Drives co-develops the drive hardware and firmware with HEDY and sells the ID700 series at scale in the British and European market. HEDY deliberately stays out of that market to protect the partner.",
+      "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
+    },
+    {
+      "domain": "www.hedydrives.com",
+      "url": "https://www.hedydrives.com/oem-packaging.html",
+      "title": "OEM Packaging & Documentation â HEDY | HEDY",
+      "h1": "OEM Packaging & Documentation",
+      "description": "Export-ready packing, multilingual manuals and documentation that matches the unit shipped. HEDY supports machine builders and distributors with three stable drive platforms.",
+      "excerpt": "Export-ready packing, multilingual manuals and documentation that matches the unit shipped.",
+      "image": "https://www.hedydrives.com/assets/img/hedyi/logo-hedy.png"
+    },
+    {
+      "domain": "www.aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/products.html",
+      "title": "DCKV Products: Control Cabinet, Smart Controller, Dampers and Sensors | AICOOKS",
+      "h1": "Four components working in harmony.",
+      "description": "Explore AICOOKS DCKV hardware: AI control cabinet, SS304 smart fan controller, motorised dampers and infrared smoke sensors. UL, CE and ISO 9001 certified.",
+      "excerpt": "Sensor-led exhaust, supply, dampers, UV and BMS control for premium projects.",
+      "image": "https://www.aicooks-dckv.com/assets/images/dckv-control-cabinet.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/solutions.html",
+      "title": "Kitchen Ventilation Solutions by Industry | AICOOKS DCKV",
+      "h1": "One system, tuned to how each kitchen cooks.",
+      "description": "Demand-controlled ventilation for hotels, restaurants, airports, universities, central kitchens and remote mining camps. Per-hood control, BMS integration and flexible commercial models.",
+      "excerpt": "Sensor-led exhaust, supply, dampers, UV and BMS control for premium projects.",
+      "image": ""
+    },
+    {
+      "domain": "www.aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/case-studies/index.html",
+      "title": "DCKV Case Studies by Sector | AICOOKS",
+      "h1": "Different kitchens. Different problems. One control platform.",
+      "description": "Explore representative AICOOKS demand-controlled kitchen ventilation projects in hotels, airports, chains, canteens, food courts and hospitals.",
+      "excerpt": "Sensor-led exhaust, supply, dampers, UV and BMS control for premium projects.",
+      "image": "https://www.aicooks-dckv.com/assets/images/case-wyndham-hotel.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/about.html",
+      "title": "About AICOOKS | HEDY Group Manufacturing Background",
+      "h1": "Built on a manufacturing group. Designed for real kitchens.",
+      "description": "AICOOKS is developed by Guangzhou HEDY Intelligent Equipment Co., Ltd., a subsidiary of HEDY Group founded in 1997. Learn about our company structure, manufacturing capabilities and 30,000+ kitchen installations.",
+      "excerpt": "Sensor-led exhaust, supply, dampers, UV and BMS control for premium projects.",
+      "image": "https://www.aicooks-dckv.com/assets/images/certification-ul.png"
+    },
+    {
+      "domain": "www.aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/case-studies/wyndham-grand-hotel-anhua.html",
+      "title": "Wyndham Grand Hotel Anhua | Measured DCKV Savings",
+      "h1": "Wyndham Grand Hotel Anhua: six kitchens, measured in kWh.",
+      "description": "Measured Q1 2023 kitchen ventilation savings at Wyndham Grand Hotel Anhua: six systems, 69.7% weighted exhaust saving and about 443,800 kWh projected annual saving.",
+      "excerpt": "Sensor-led exhaust, supply, dampers, UV and BMS control for premium projects.",
+      "image": "https://www.aicooks-dckv.com/assets/images/case-wyndham-hotel.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/case-studies/five-star-hotel.html",
+      "title": "Five-Star Hotel: Quiet Kitchens, Lower Utility Bills | AICOOKS DCKV",
+      "h1": "Five-Star Hotel: Quiet Kitchens, Lower Utility Bills",
+      "description": "How a five-star hotel kitchen cut exhaust energy and noise with a retrofitted AICOOKS DCKV system that respects banquet peaks and quiet service periods.",
+      "excerpt": "Sensor-led exhaust, supply, dampers, UV and BMS control for premium projects.",
+      "image": "https://www.aicooks-dckv.com/assets/images/case-hotel.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/case-studies/international-airport.html",
+      "title": "International Airport: 24-Hour Extraction With Built-In Failover | AICOOKS DCKV",
+      "h1": "International Airport: 24-Hour Extraction With Built-In Failover",
+      "description": "A round-the-clock airport terminal kitchen uses zoned DCKV, backup variable-speed control and BMS supervision to keep extraction available without constant full-speed operation.",
+      "excerpt": "Sensor-led exhaust, supply, dampers, UV and BMS control for premium projects.",
+      "image": "https://www.aicooks-dckv.com/assets/images/case-airport.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.com",
+      "url": "https://www.aicooks-dckv.com/case-studies/restaurant-chain.html",
+      "title": "Restaurant Chain: One Standard, Measured Across Every Branch | AICOOKS DCKV",
+      "h1": "Restaurant Chain: One Standard, Measured Across Every Branch",
+      "description": "How a multi-site restaurant group uses per-hood metering and remote monitoring to compare ventilation operating cost across branches and roll out proven settings consistently.",
+      "excerpt": "Sensor-led exhaust, supply, dampers, UV and BMS control for premium projects.",
+      "image": "https://www.aicooks-dckv.com/assets/images/case-qsr.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/about/",
+      "title": "Ð ÐºÐ¾Ð¼Ð¿Ð°Ð½Ð¸Ð¸ AICOOKS DCKV | AICOOKS DCKV",
+      "h1": "Ð ÐºÐ¾Ð¼Ð¿Ð°Ð½Ð¸Ð¸ AICOOKS DCKV",
+      "description": "ÐÑÐ¾Ð¸Ð·Ð²Ð¾Ð´Ð¸ÑÐµÐ»Ñ ÑÐ¸ÑÑÐµÐ¼ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ¾Ð½Ñ AICOOKS DCKV: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¾ÑÐ½ÐµÑÐ³Ð¸Ð¸ Ð½Ð° Ð²ÑÑÑÐ¶ÐºÐµ 50â80 % Ð¸ Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑÑÑÐ°. ÐÐ°Ð¿ÑÐ¾ÑÐ¸ÑÐµ ÑÐ°ÑÑÑÑ.",
+      "excerpt": "ÐÑÐ¾Ð¸Ð·Ð²Ð¾Ð´Ð¸ÑÐµÐ»Ñ ÑÐ¸ÑÑÐµÐ¼ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ¾Ð½Ñ AICOOKS DCKV: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¾ÑÐ½ÐµÑÐ³Ð¸Ð¸ Ð½Ð° Ð²ÑÑÑÐ¶ÐºÐµ 50â80 % Ð¸ Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑÑÑÐ°. ÐÐ°Ð¿ÑÐ¾ÑÐ¸ÑÐµ ÑÐ°ÑÑÑÑ.",
+      "image": "https://www.aicooks-dckv.net/assets/img/crop/crop-dckv-control-system.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/case-studies/",
+      "title": "ÐÐ·Ð¼ÐµÑÐµÐ½Ð½ÑÐµ ÑÐµÐ·ÑÐ»ÑÑÐ°ÑÑ Ð½Ð° ÑÐµÐ°Ð»ÑÐ½ÑÑ Ð¾Ð±ÑÐµÐºÑÐ°Ñ | AICOOKS DCKV",
+      "h1": "ÐÐ·Ð¼ÐµÑÐµÐ½Ð½ÑÐµ ÑÐµÐ·ÑÐ»ÑÑÐ°ÑÑ Ð½Ð° ÑÐµÐ°Ð»ÑÐ½ÑÑ Ð¾Ð±ÑÐµÐºÑÐ°Ñ",
+      "description": "Ð ÐµÐ°Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½ÑÐµ Ð¿ÑÐ¾ÐµÐºÑÑ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ Ñ Ð¸Ð·Ð¼ÐµÑÐµÐ½Ð½Ð¾Ð¹ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸ÐµÐ¹. ÐÑÑÑÐ¶Ð½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¾Ñ Ð´Ð»Ñ ÑÑÐ¾Ð»Ð¾Ð²Ð¾Ð¹. Ð£ÑÐ¾ÑÐ½Ð¸ÑÐµ ÑÐµÐ½Ñ Ð¸ ÑÑÐ¾ÐºÐ¸ Ð¿Ð¾ÑÑÐ°Ð²ÐºÐ¸.",
+      "excerpt": "Ð ÐµÐ°Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½ÑÐµ Ð¿ÑÐ¾ÐµÐºÑÑ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ Ñ Ð¸Ð·Ð¼ÐµÑÐµÐ½Ð½Ð¾Ð¹ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸ÐµÐ¹. ÐÑÑÑÐ¶Ð½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¾Ñ Ð´Ð»Ñ ÑÑÐ¾Ð»Ð¾Ð²Ð¾Ð¹. Ð£ÑÐ¾ÑÐ½Ð¸ÑÐµ ÑÐµÐ½Ñ Ð¸ ÑÑÐ¾ÐºÐ¸ Ð¿Ð¾ÑÑÐ°Ð²ÐºÐ¸.",
+      "image": "https://www.aicooks-dckv.net/assets/img/original/case-wyndham-hotel.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/cases/",
+      "title": "ÐÐµÐ¹ÑÑ Ð¸ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ | AICOOKS DCKV",
+      "h1": "ÐÐµÐ¹ÑÑ Ð¸ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ",
+      "description": "ÐÐ±Ð¾ÑÑÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð¸ ÑÐµÑÐµÐ½Ð¸Ñ AICOOKS DCKV: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¾ÑÐ½ÐµÑÐ³Ð¸Ð¸ Ð½Ð° Ð²ÑÑÑÐ¶ÐºÐµ 50â80 % Ð¸ Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑÑÑÐ°. Ð£ÑÐ¾ÑÐ½Ð¸ÑÐµ ÑÐµÐ½Ñ Ð¸ ÑÑÐ¾ÐºÐ¸ Ð¿Ð¾ÑÑÐ°Ð²ÐºÐ¸.",
+      "excerpt": "ÐÐ±Ð¾ÑÑÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð¸ ÑÐµÑÐµÐ½Ð¸Ñ AICOOKS DCKV: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¾ÑÐ½ÐµÑÐ³Ð¸Ð¸ Ð½Ð° Ð²ÑÑÑÐ¶ÐºÐµ 50â80 % Ð¸ Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑÑÑÐ°. Ð£ÑÐ¾ÑÐ½Ð¸ÑÐµ ÑÐµÐ½Ñ Ð¸ ÑÑÐ¾ÐºÐ¸ Ð¿Ð¾ÑÑÐ°Ð²ÐºÐ¸.",
+      "image": "https://www.aicooks-dckv.net/assets/img/seo/skhema-zonirovaniya-vytyazhki-dckv.png"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/cases/sheraton-yiyang-measured/",
+      "title": "Four Points by Sheraton Yiyang: ÑÐµÑÑÑ ÐºÑÑÐ¾Ð½Ñ, ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ 71â82 % | AICOOKS DCKV",
+      "h1": "Four Points by Sheraton Yiyang: ÑÐµÑÑÑ ÐºÑÑÐ¾Ð½Ñ, ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ 71â82 %",
+      "description": "Ð ÐµÐ°Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½ÑÐµ Ð¿ÑÐ¾ÐµÐºÑÑ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ Ñ Ð¸Ð·Ð¼ÐµÑÐµÐ½Ð½Ð¾Ð¹ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸ÐµÐ¹. ÐÑÑÑÐ¶Ð½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¾Ñ: ÐºÑÐ¿Ð¸ÑÑ. Ð£ÑÐ¾ÑÐ½Ð¸ÑÐµ ÑÐµÐ½Ñ Ð¸ ÑÑÐ¾ÐºÐ¸ Ð¿Ð¾ÑÑÐ°Ð²ÐºÐ¸.",
+      "excerpt": "Ð ÐµÐ°Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½ÑÐµ Ð¿ÑÐ¾ÐµÐºÑÑ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ Ñ Ð¸Ð·Ð¼ÐµÑÐµÐ½Ð½Ð¾Ð¹ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸ÐµÐ¹. ÐÑÑÑÐ¶Ð½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¾Ñ: ÐºÑÐ¿Ð¸ÑÑ. Ð£ÑÐ¾ÑÐ½Ð¸ÑÐµ ÑÐµÐ½Ñ Ð¸ ÑÑÐ¾ÐºÐ¸ Ð¿Ð¾ÑÑÐ°Ð²ÐºÐ¸.",
+      "image": "https://www.aicooks-dckv.net/assets/img/seo/otel-yiyang-shereaton-four-points.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/cases/wyndham-measured/",
+      "title": "Wyndham Grand Hotel Anhua: ÑÐµÑÑÑ ÐºÑÑÐ¾Ð½Ñ, Ð·Ð°Ð¼ÐµÑÑ Ð² ÐºÐÑÂ·Ñ | AICOOKS DCKV",
+      "h1": "Wyndham Grand Hotel Anhua: ÑÐµÑÑÑ ÐºÑÑÐ¾Ð½Ñ, Ð·Ð°Ð¼ÐµÑÑ Ð² ÐºÐÑÂ·Ñ",
+      "description": "Ð ÐµÐ°Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½ÑÐµ Ð¿ÑÐ¾ÐµÐºÑÑ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ Ñ Ð¸Ð·Ð¼ÐµÑÐµÐ½Ð½Ð¾Ð¹ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸ÐµÐ¹: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¾ÑÐ½ÐµÑÐ³Ð¸Ð¸ Ð½Ð° Ð²ÑÑÑÐ¶ÐºÐµ 50â80 % Ð¸ Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑÑÑÐ°. Ð Ð°ÑÑÑÐ¸ÑÐ°Ð¹ÑÐµ.",
+      "excerpt": "Ð ÐµÐ°Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½ÑÐµ Ð¿ÑÐ¾ÐµÐºÑÑ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ Ñ Ð¸Ð·Ð¼ÐµÑÐµÐ½Ð½Ð¾Ð¹ ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸ÐµÐ¹: ÑÐºÐ¾Ð½Ð¾Ð¼Ð¸Ñ ÑÐ»ÐµÐºÑÑÐ¾ÑÐ½ÐµÑÐ³Ð¸Ð¸ Ð½Ð° Ð²ÑÑÑÐ¶ÐºÐµ 50â80 % Ð¸ Ð¾ÐºÑÐ¿Ð°ÐµÐ¼Ð¾ÑÑÑ 12â24 Ð¼ÐµÑÑÑÐ°. Ð Ð°ÑÑÑÐ¸ÑÐ°Ð¹ÑÐµ.",
+      "image": "https://www.aicooks-dckv.net/assets/img/original/case-wyndham-hotel.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/products/",
+      "title": "ÐÐ±Ð¾ÑÑÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ Ð¸Ð½ÑÐµÐ»Ð»ÐµÐºÑÑÐ°Ð»ÑÐ½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸ | AICOOKS DCKV",
+      "h1": "ÐÐ±Ð¾ÑÑÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ Ð¸Ð½ÑÐµÐ»Ð»ÐµÐºÑÑÐ°Ð»ÑÐ½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸",
+      "description": "ÐÐ±Ð¾ÑÑÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ Ð¿ÑÐ¸ÑÐ¾ÑÐ½Ð¾-Ð²ÑÑÑÐ¶Ð½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸. ÐÐ»Ñ ÐºÑÑÐ½Ð¸ ÑÐµÑÑÐ¾ÑÐ°Ð½Ð°. ÐÐ°Ð¿ÑÐ¾ÑÐ¸ÑÐµ ÐºÐ¾Ð¼Ð¼ÐµÑÑÐµÑÐºÐ¾Ðµ Ð¿ÑÐµÐ´Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ.",
+      "excerpt": "ÐÐ±Ð¾ÑÑÐ´Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð´Ð»Ñ Ð¿ÑÐ¸ÑÐ¾ÑÐ½Ð¾-Ð²ÑÑÑÐ¶Ð½Ð¾Ð¹ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸. ÐÐ»Ñ ÐºÑÑÐ½Ð¸ ÑÐµÑÑÐ¾ÑÐ°Ð½Ð°. ÐÐ°Ð¿ÑÐ¾ÑÐ¸ÑÐµ ÐºÐ¾Ð¼Ð¼ÐµÑÑÐµÑÐºÐ¾Ðµ Ð¿ÑÐµÐ´Ð»Ð¾Ð¶ÐµÐ½Ð¸Ðµ.",
+      "image": "https://www.aicooks-dckv.net/assets/img/original/dckv-control-cabinet.jpg"
+    },
+    {
+      "domain": "www.aicooks-dckv.net",
+      "url": "https://www.aicooks-dckv.net/solutions/",
+      "title": "Ð ÐµÑÐµÐ½Ð¸Ñ Ð¿Ð¾Ð´ Ð²Ð°ÑÑ ÐºÑÑÐ½Ñ Ð¸ Ð²Ð°Ñ Ð±Ð¸Ð·Ð½ÐµÑ | AICOOKS DCKV",
+      "h1": "Ð ÐµÑÐµÐ½Ð¸Ñ Ð¿Ð¾Ð´ Ð²Ð°ÑÑ ÐºÑÑÐ½Ñ Ð¸ Ð²Ð°Ñ Ð±Ð¸Ð·Ð½ÐµÑ",
+      "description": "Ð ÐµÑÐµÐ½Ð¸Ñ Ð¿Ð¾ ÑÐ½ÐµÑÐ³Ð¾ÑÐ±ÐµÑÐµÐ¶ÐµÐ½Ð¸Ñ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸: Ð´Ð°ÑÑÐ¸ÐºÐ¸ Ð´ÑÐ¼Ð° Ð¸ ÑÐµÐ¿Ð»Ð°, Ð¿ÑÐµÐ¾Ð±ÑÐ°Ð·Ð¾Ð²Ð°ÑÐµÐ»Ñ ÑÐ°ÑÑÐ¾ÑÑ Ð¸ Ð²Ð¾Ð·Ð´ÑÑÐ½ÑÐµ Ð·Ð°ÑÐ»Ð¾Ð½ÐºÐ¸ Ð² Ð¾Ð´Ð½Ð¾Ð¼ ÑÐºÐ°ÑÑ. ÐÐ°Ð¿ÑÐ¾ÑÐ¸ÑÐµ ÑÐ°ÑÑÑÑ.",
+      "excerpt": "Ð ÐµÑÐµÐ½Ð¸Ñ Ð¿Ð¾ ÑÐ½ÐµÑÐ³Ð¾ÑÐ±ÐµÑÐµÐ¶ÐµÐ½Ð¸Ñ Ð²ÐµÐ½ÑÐ¸Ð»ÑÑÐ¸Ð¸ ÐºÑÑÐ½Ð¸: Ð´Ð°ÑÑÐ¸ÐºÐ¸ Ð´ÑÐ¼Ð° Ð¸ ÑÐµÐ¿Ð»Ð°, Ð¿ÑÐµÐ¾Ð±ÑÐ°Ð·Ð¾Ð²Ð°ÑÐµÐ»Ñ ÑÐ°ÑÑÐ¾ÑÑ Ð¸ Ð²Ð¾Ð·Ð´ÑÑÐ½ÑÐµ Ð·Ð°ÑÐ»Ð¾Ð½ÐºÐ¸ Ð² Ð¾Ð´Ð½Ð¾Ð¼ ÑÐºÐ°ÑÑ. ÐÐ°Ð¿ÑÐ¾ÑÐ¸ÑÐµ ÑÐ°ÑÑÑÑ.",
+      "image": "https://www.aicooks-dckv.net/assets/img/original/case-mall.jpg"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "url": "https://www.hedycomputer.com/company/about.html",
+      "title": "About HEDY | OEM ODM & EMS Manufacturer in Guangzhou",
+      "h1": "One group. Four manufacturing divisions.",
+      "description": "HEDY is an OEM/ODM and EMS manufacturer in Guangzhou with four divisions: computing, display and touch, power and networking, and manufacturing services.",
+      "excerpt": "HEDY is a hardware manufacturer in Guangzhou. We build computing products, display and touch terminals, power and networking equipment, and provide EMS and PCBA services â all from one industrial park, under one quality system.",
+      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "url": "https://www.hedycomputer.com/computing/index.html",
+      "title": "HEDY Computing | Mini PC, All-in-One, Laptop, Industrial PC OEM",
+      "h1": "Computing products, built on our own lines.",
+      "description": "HEDY computing products: mini PC, all-in-one PC, laptop, desktop, industrial panel PC, workstation and server platforms. OEM and ODM manufacturing in Guangzhou.",
+      "excerpt": "Mini PCs, all-in-one desktops, laptops, tower desktops, industrial panel PCs, workstations and server platforms. OEM and ODM for brand owners, integrators and project contractors.",
+      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "url": "https://www.hedycomputer.com/computing/all-in-one.html",
+      "title": "All-in-One PC OEM / ODM Manufacturer | 21.5 to 27 inch",
+      "h1": "All-in-One PC",
+      "description": "All-in-one PC manufacturing at HEDY: 21.5 to 27 inch IPS panels, micro-bezel design, OEM branding, custom configurations and project delivery.",
+      "excerpt": "Integrated desktops with an IPS panel, micro-bezel design and the whole computer behind the screen.",
+      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "url": "https://www.hedycomputer.com/computing/desktop.html",
+      "title": "Desktop PC OEM / ODM Manufacturer | Tower, SFF and Mid Tower",
+      "h1": "Desktop PC",
+      "description": "Desktop PC OEM/ODM manufacturing at HEDY: tower, small form factor and mid tower chassis on x86 platforms with custom branding and configuration.",
+      "excerpt": "Tower, small form factor and mid tower desktops. The volume workhorse of the computing range.",
+      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "url": "https://www.hedycomputer.com/computing/index.html",
+      "title": "HEDY Computing | Mini PC, All-in-One, Laptop, Industrial PC OEM",
+      "h1": "Computing products, built on our own lines.",
+      "description": "HEDY computing products: mini PC, all-in-one PC, laptop, desktop, industrial panel PC, workstation and server platforms. OEM and ODM manufacturing in Guangzhou.",
+      "excerpt": "Mini PCs, all-in-one desktops, laptops, tower desktops, industrial panel PCs, workstations and server platforms. OEM and ODM for brand owners, integrators and project contractors.",
+      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "url": "https://www.hedycomputer.com/computing/industrial-panel-pc.html",
+      "title": "Industrial Panel PC OEM Manufacturer | Fanless, IP65, Wide Temperature",
+      "h1": "Industrial Panel PC",
+      "description": "Industrial panel PC manufacturing at HEDY: fanless designs, IP65 front panels, wide temperature operation, 7 to 21.5 inch, OEM and project delivery.",
+      "excerpt": "Fanless panel PCs with IP65 front panels and wide temperature operation, for machine control and harsh environments.",
+      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "url": "https://www.hedycomputer.com/computing/laptop.html",
+      "title": "Laptop & Notebook OEM / ODM Manufacturer | 14 to 16 inch",
+      "h1": "Laptop & Notebook",
+      "description": "Laptop and notebook OEM/ODM manufacturing at HEDY: 14 to 16 inch x86 notebooks with custom branding, configuration and project delivery.",
+      "excerpt": "14 to 16 inch notebooks on x86 platforms, built for brand owners and institutional rollouts.",
+      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
+    },
+    {
+      "domain": "www.hedycomputer.com",
+      "url": "https://www.hedycomputer.com/computing/mini-pc.html",
+      "title": "Mini PC & AI Host OEM / ODM Manufacturer",
+      "h1": "Mini PC & AI Host",
+      "description": "Mini PC and compact AI host manufacturing at HEDY: x86 platforms, 0.5 to 2 litre chassis, VESA mounting, OEM branding and custom configurations.",
+      "excerpt": "Compact x86 desktops and edge AI hosts. Small enough to mount behind a display, configurable enough to be a product line.",
+      "image": "https://www.hedycomputer.com/assets/img/hedy-logo.png"
+    }
+  ]
+}

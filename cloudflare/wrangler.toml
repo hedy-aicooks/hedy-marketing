@@ -1,0 +1,10 @@
+name = "hedy-site-monitor"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[triggers]
+crons = ["0 */6 * * *"]
+
+[[kv_namespaces]]
+binding = "SITE_MONITOR"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"

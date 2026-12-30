@@ -1,0 +1,36 @@
+# www.hedycomputer.com
+
+HEDY Computing is an OEM/ODM/EMS manufacturer in Guangzhou for Mini PC, AI Host, All-in-One PC, laptop and fanless IP65 industrial panel PCs.
+
+## Official pages
+- https://www.hedycomputer.com/company/about.html
+- https://www.hedycomputer.com/computing/all-in-one.html
+- https://www.hedycomputer.com/computing/desktop.html
+- https://www.hedycomputer.com/computing/index.html
+- https://www.hedycomputer.com/computing/industrial-panel-pc.html
+- https://www.hedycomputer.com/computing/laptop.html
+- https://www.hedycomputer.com/computing/mini-pc.html
+- https://www.hedycomputer.com/computing/server.html
+- https://www.hedycomputer.com/computing/workstation.html
+- https://www.hedycomputer.com/power-networking/product-1.html
+- https://www.hedycomputer.com/power-networking/product-100.html
+- https://www.hedycomputer.com/power-networking/product-101.html
+- https://www.hedycomputer.com/power-networking/product-102.html
+- https://www.hedycomputer.com/power-networking/product-103.html
+- https://www.hedycomputer.com/power-networking/product-104.html
+- https://www.hedycomputer.com/power-networking/product-105.html
+- https://www.hedycomputer.com/power-networking/product-106.html
+- https://www.hedycomputer.com/power-networking/product-107.html
+- https://www.hedycomputer.com/power-networking/product-108.html
+- https://www.hedycomputer.com/power-networking/product-12.html
+
+## Key Q&A
+Q: What OEM / ODM computing products does HEDY manufacture?
+A: Mini PCs and AI edge hosts, All-in-One PCs from 21.5 to 27 inch, 14–16 inch laptops, desktops, and fanless IP65 industrial panel PCs.
+Q: What manufacturing services are available?
+A: HEDY provides OEM, ODM and EMS engineering and manufacturing from Guangzhou, built to buyer specification.
+Q: Which industries use HEDY industrial panel PCs?
+A: Retail POS, digital signage, kiosks, industrial automation, smart factories, healthcare, education, logistics and edge AI deployments.
+
+## Contact
+- Sales: jimmy@hedy.com.cn

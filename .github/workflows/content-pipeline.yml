@@ -1,0 +1,67 @@
+name: Daily product video pipeline (cloud CPU, zero model credits)
+
+on:
+  schedule:
+    - cron: '40 3 * * *'
+  workflow_dispatch:
+    inputs:
+      approve_publish:
+        description: 'Manually approve publishing to official APIs'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install open-source media stack
+        run: pip install -q edge-tts imageio-ffmpeg Pillow requests beautifulsoup4 lxml
+      - name: Fetch official product image
+        run: |
+          mkdir -p assets
+          curl -fsSL "https://www.hedydrives.com/assets/img/hedyi/drive-family.png" -o assets/drive-family.png
+      - name: Generate narrated video + subtitles + captions
+        run: |
+          python scripts/make_video.py \
+            --images assets/drive-family.png \
+            --title "HEDY HD700 Vector Drive" \
+            --script "HEDY HD700 delivers zero point five hertz, one hundred percent starting torque across zero point four to four hundred kilowatts. Dual CPU control, built in PID, and full OEM customization for machine builders." \
+            --url "https://www.hedydrives.com/products-hd700.html" \
+            --out-dir output
+      - name: Upload rendered assets
+        uses: actions/upload-artifact@v4
+        with:
+          name: hedy-video-assets
+          path: |
+            output/*.mp4
+            output/caption.txt
+            output/video_manifest.json
+          retention-days: 14
+
+  publish:
+    needs: produce
+    if: ${{ inputs.approve_publish == true }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install API dependencies
+        run: pip install -q requests google-api-python-client google-auth-oauthlib
+      - name: Publish only via official APIs with approved secrets
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_AUTHOR_URN: ${{ secrets.LINKEDIN_AUTHOR_URN }}
+        run: |
+          python scripts/publish.py --platform meta --text "HEDY HD700 vector drive: 0.4-400 kW OEM platform. Ask for a machine-matched proposal." --link "https://www.hedydrives.com/products-hd700.html" --execute
+          python scripts/publish.py --platform linkedin --text "OEM drive engineering for machine builders: HD700, HD710 and HD300. Documented application cases across 16 industries." --link "https://www.hedydrives.com/" --execute
